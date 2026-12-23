@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packName": "Asymptote",
-  "packVersion": "1.0.2",
+  "packVersion": "1.0.3",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.268",
-  "changelog": "Добавлены конфиги (134 файла). Всего файлов: 199 (65 модов + 134 конфига).",
+  "changelog": "Удалены конфиги отсутствующих модов и .bak-файлы (21 файл). Всего файлов: 178 (65 модов + 113 конфигов).",
   "files": [
     {
       "path": "mods/architectury-13.0.12-neoforge.jar",
@@ -427,12 +427,6 @@
       "size": 229
     },
     {
-      "path": "config/chunky/config.json",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/chunky/config.json",
-      "sha256": "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8",
-      "size": 146
-    },
-    {
       "path": "config/climbable_ropes-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/climbable_ropes-client.toml",
       "sha256": "f9bfb0bbfc40e8bf7069010c6d1d5c9536b493377fb9ec3529338d7a0e35f5ab",
@@ -461,12 +455,6 @@
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/copycats-server.toml",
       "sha256": "3a2e328d298b0ef379673beffa566eda2d92b4f1d0e00425573b59f0ea66e646",
       "size": 363
-    },
-    {
-      "path": "config/create_chunk_cannons-common.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_chunk_cannons-common.toml",
-      "sha256": "d209d0627c8d41904a4798f5ec233d4b531875240e926e69e434c740c90f9190",
-      "size": 3455
     },
     {
       "path": "config/create_connected-common.toml",
@@ -637,12 +625,6 @@
       "size": 1897
     },
     {
-      "path": "config/createtweakedcontrollers-client.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/createtweakedcontrollers-client.toml",
-      "sha256": "29a574cda8c1958ee8a4bcc370a6317acf5406ff3e07ed4b821ecc4f5134cc9f",
-      "size": 1176
-    },
-    {
       "path": "config/dhturbo-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/dhturbo-common.toml",
       "sha256": "c9482278848752b659773f8cfaadac1bd95bc860500a87fc39bfb377413942c9",
@@ -659,18 +641,6 @@
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/dynamic_fps.json",
       "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
       "size": 3
-    },
-    {
-      "path": "config/earthplatform-client.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/earthplatform-client.toml",
-      "sha256": "1255ac14fffeb353d4308cbc2a941e9cca88c0454922342884a2eda5beb31312",
-      "size": 15012
-    },
-    {
-      "path": "config/earthplatform-common.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/earthplatform-common.toml",
-      "sha256": "c8a06d81284b927c4ded7059416abd046bf38838b7370ffbbf94ee32ae2102b7",
-      "size": 11342
     },
     {
       "path": "config/emi.css",
@@ -693,18 +663,6 @@
     {
       "path": "config/flywheel-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/flywheel-client.toml",
-      "sha256": "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8",
-      "size": 637
-    },
-    {
-      "path": "config/flywheel-client-1.toml.bak",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/flywheel-client-1.toml.bak",
-      "sha256": "49414280350d38397bb99dc9f721e07e8d3d17920094455f08ae10079d460d9a",
-      "size": 637
-    },
-    {
-      "path": "config/flywheel-client-2.toml.bak",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/flywheel-client-2.toml.bak",
       "sha256": "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8",
       "size": 637
     },
@@ -871,54 +829,6 @@
       "size": 635
     },
     {
-      "path": "config/powergrid-client.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/powergrid-client.toml",
-      "sha256": "44e32eb7ffca8a97893c63379b4516cb6a9e9f1b1782b0302efb9fa54155a4ae",
-      "size": 1300
-    },
-    {
-      "path": "config/powergrid-common.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/powergrid-common.toml",
-      "sha256": "83e87856ebe127cef716c77137b3ebc0178612438022fe12498750f94432555c",
-      "size": 624
-    },
-    {
-      "path": "config/powergrid-server.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/powergrid-server.toml",
-      "sha256": "9d58c62c1164f0e12a54f509139bf2ea40bc75a797a2b3a2ca67f542622f4cad",
-      "size": 14585
-    },
-    {
-      "path": "config/punchy/menu_prefs.json",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/punchy/menu_prefs.json",
-      "sha256": "264a21514b0fbfff206cf3cd96939df4ebd53cc0971994cf38626494b4e87eb6",
-      "size": 128
-    },
-    {
-      "path": "config/punchy/punchy_config.json",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/punchy/punchy_config.json",
-      "sha256": "df06e62447172993cfe2567165cf6fe74036508ac53cb4d83f0fd647852ad815",
-      "size": 1415
-    },
-    {
-      "path": "config/punchy/triggerable-keybindings.json",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/punchy/triggerable-keybindings.json",
-      "sha256": "9148991f4ec6e759cf2b45ea60f02650959b8a3f6ed5b16522ed5ed63cfcf3ea",
-      "size": 101
-    },
-    {
-      "path": "config/punchy_moves/camera.json",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/punchy_moves/camera.json",
-      "sha256": "ba1ee19bb4f82b2462b6087da65b21482ce26b229b968a53ef0ea4b42b6f3746",
-      "size": 360
-    },
-    {
-      "path": "config/punchy_moves/tutorial_seen_v1",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/punchy_moves/tutorial_seen_v1",
-      "sha256": "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f",
-      "size": 5
-    },
-    {
       "path": "config/resourcify.json",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/resourcify.json",
       "sha256": "ade1b4a28332a849a0b3dfe006db3d1ef22810301999316fd58a34b130968fb5",
@@ -931,26 +841,8 @@
       "size": 710
     },
     {
-      "path": "config/rrls.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/rrls.toml",
-      "sha256": "50aa30a1d8c6d5c07552b639a63169d7dc34936d84bd8b97af80e0083e851b9d",
-      "size": 924
-    },
-    {
       "path": "config/sable-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sable-client.toml",
-      "sha256": "5f816a5d7d32cc56ff3f26e3adbb25c6bfea6d81aba088cca9e00d42d73753e4",
-      "size": 946
-    },
-    {
-      "path": "config/sable-client-1.toml.bak",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sable-client-1.toml.bak",
-      "sha256": "7915780a3c652760bc168a0505dcdceefe4c50c43f604b18c31cdcd7287016a4",
-      "size": 924
-    },
-    {
-      "path": "config/sable-client-2.toml.bak",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sable-client-2.toml.bak",
       "sha256": "5f816a5d7d32cc56ff3f26e3adbb25c6bfea6d81aba088cca9e00d42d73753e4",
       "size": 946
     },
@@ -1097,24 +989,6 @@
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/subtle_effects/items.toml",
       "sha256": "20fb36eebeb21c9c94746da542234dda7af5d438dcecd1957b32d925d02b622e",
       "size": 1119
-    },
-    {
-      "path": "config/tectonic.json",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/tectonic.json",
-      "sha256": "f8159cd49fec4f6faefa98cff420db36861d71bba7aaa0a55c898b860da75f09",
-      "size": 4366
-    },
-    {
-      "path": "config/tfmg-common.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/tfmg-common.toml",
-      "sha256": "0fb1f8830443bb25e8ee0dde81490b9f49151decd42bb9f5c109ec376f6bb4b0",
-      "size": 3451
-    },
-    {
-      "path": "config/tfmg-server.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/tfmg-server.toml",
-      "sha256": "f0324f5a9542ea073b7005aa56cb598546f01c7b4e984eab707e5f8082e5fb69",
-      "size": 1889
     },
     {
       "path": "config/tracks-server.toml",
