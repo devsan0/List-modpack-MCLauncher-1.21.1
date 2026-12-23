@@ -1,16 +1,400 @@
 {
   "schemaVersion": 1,
   "packName": "Asymptote",
-  "packVersion": "1.0.0",
+  "packVersion": "1.0.1",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.268",
-  "changelog": "",
+  "changelog": "Обновлён список модов: 65 шт. (обновление Sodium до 0.8.15)",
   "files": [
     {
-      "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
-      "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
-      "size": 1292934
+      "path": "mods/architectury-13.0.12-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/architectury-13.0.12-neoforge.jar",
+      "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
+      "size": 584731
+    },
+    {
+      "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
+      "size": 122050
+    },
+    {
+      "path": "mods/bellsandwhistles-0.4.7-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/bellsandwhistles-0.4.7-1.21.1.jar",
+      "sha256": "a438cf2ea3a05120e12342484f1e12ca11526fbf4195d259ce1d7df8a9b3ffca",
+      "size": 193619
+    },
+    {
+      "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+      "sha256": "a04533b015e8e4d411d571c081c3ff7b28fb42ab6dea0046a3cde3e54166befd",
+      "size": 3717706
+    },
+    {
+      "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/chat_heads-0.15.7-neoforge-1.21.jar",
+      "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391",
+      "size": 91948
+    },
+    {
+      "path": "mods/climbable_ropes-2.2.3.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/climbable_ropes-2.2.3.jar",
+      "sha256": "d227c3206393c86f03599df3c5336bb66846738496c39e95f7c7de1843524c3d",
+      "size": 104389
+    },
+    {
+      "path": "mods/cloth-config-15.0.166-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/cloth-config-15.0.166-neoforge.jar",
+      "sha256": "a9e5a11956b9e1600a7a11565987e2903cf20ef1208554c2daf8e6bba73c130f",
+      "size": 1164704
+    },
+    {
+      "path": "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar",
+      "sha256": "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759",
+      "size": 1805121
+    },
+    {
+      "path": "mods/create_connected-1.3.4-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_connected-1.3.4-mc1.21.1.jar",
+      "sha256": "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe",
+      "size": 6806594
+    },
+    {
+      "path": "mods/create_factory-0.7b-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_factory-0.7b-1.21.1.jar",
+      "sha256": "a2dc0e9dd3c894e1373512035a6483701827a42e1f3da334da9457c124639f6e",
+      "size": 212765
+    },
+    {
+      "path": "mods/create_ltab-4.1.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_ltab-4.1.1.jar",
+      "sha256": "46224ada0a0e4f9615d19faf34182b99a9806495605792dbe86893a7a52ec888",
+      "size": 2894670
+    },
+    {
+      "path": "mods/create_radar-5.1.3-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_radar-5.1.3-1.21.1.jar",
+      "sha256": "f06300fe8a5e663720f38944094b2f367d6912e15a4e1c6c0daf4369cb6d2c25",
+      "size": 5736688
+    },
+    {
+      "path": "mods/create_submarine-3.3.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_submarine-3.3.0.jar",
+      "sha256": "99709e004c8a7a36cb3439c0200ffd0c8ff5d7ca4fb77d49f76395d803864ba1",
+      "size": 8109785
+    },
+    {
+      "path": "mods/create_the_air_wars-5.00.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_the_air_wars-5.00.jar",
+      "sha256": "09f87736350cc23eb578b9868d7767268ef748b1ede8a995c51ee788282e6c1c",
+      "size": 21313903
+    },
+    {
+      "path": "mods/create-1.21.1-6.0.10.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create-1.21.1-6.0.10.jar",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+      "size": 19123767
+    },
+    {
+      "path": "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "sha256": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f",
+      "size": 33133981
+    },
+    {
+      "path": "mods/createbigcannons-5.11.7+mc.1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createbigcannons-5.11.7%2Bmc.1.21.1.jar",
+      "sha256": "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca",
+      "size": 3771506
+    },
+    {
+      "path": "mods/createdieselgenerators-1.21.1-1.3.16.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createdieselgenerators-1.21.1-1.3.16.jar",
+      "sha256": "e04eba6ea9b959f0e8fdfe2aeceafd445ccd777a0a0e5aacd011123d49cdffcd",
+      "size": 3155795
+    },
+    {
+      "path": "mods/createframed-1.21.1-1.8.2.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createframed-1.21.1-1.8.2.jar",
+      "sha256": "a1f0434f5485de5ba5683320ebca7b71841488421a5249641ae357dbeeb35283",
+      "size": 2871366
+    },
+    {
+      "path": "mods/creategoggles-1.21.1-6.1.1-[NEOFORGE].jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/creategoggles-1.21.1-6.1.1-%5BNEOFORGE%5D.jar",
+      "sha256": "f08ff14c72ff15de9b3c87200ad06115ff48c73ac21458e038d6e137e162a907",
+      "size": 180932
+    },
+    {
+      "path": "mods/createliquidfuel-3.0.0-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createliquidfuel-3.0.0-1.21.1.jar",
+      "sha256": "6b0ccd1579f59d13b927d7462a1f3c60b1069da967e54d3fb5629dbe2ff89216",
+      "size": 21815
+    },
+    {
+      "path": "mods/createpropulsion-2.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createpropulsion-2.1.jar",
+      "sha256": "87a303f6d47b6f9e3bec2f6acb3cc23fd7ee78963cf439255c5aad6665a08e1a",
+      "size": 2185379
+    },
+    {
+      "path": "mods/createtree-3.2.5.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createtree-3.2.5.jar",
+      "sha256": "e0a931ae53ac01a107074b7c689af8bf0d672ba34986b64c1998587eaa3b60e9",
+      "size": 218611
+    },
+    {
+      "path": "mods/dhturbo-neoforge-1.21.1-1.6.7.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/dhturbo-neoforge-1.21.1-1.6.7.jar",
+      "sha256": "2dcd49f7ac15d8c355ecac2a34d4f91436c9d44e68fcd9820af91115944cdc7f",
+      "size": 516237
+    },
+    {
+      "path": "mods/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+      "sha256": "8aa2776478dbd6b1a7c549efb09f2ced757dc22acdbc11a3893e7a402b2860d3",
+      "size": 30175105
+    },
+    {
+      "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+      "sha256": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e",
+      "size": 220193
+    },
+    {
+      "path": "mods/emi_create_schematics-1.1.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/emi_create_schematics-1.1.1.jar",
+      "sha256": "d95aef00ea8f604cda518b97cb03eb2c21fb04b121014d55da3fdca4506f2231",
+      "size": 228737
+    },
+    {
+      "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
+      "sha256": "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c",
+      "size": 1111538
+    },
+    {
+      "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "sha256": "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4",
+      "size": 1526850
+    },
+    {
+      "path": "mods/ferritecore-7.0.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/ferritecore-7.0.3-neoforge.jar",
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "size": 121559
+    },
+    {
+      "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+      "sha256": "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5",
+      "size": 2392720
+    },
+    {
+      "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
+      "size": 368896
+    },
+    {
+      "path": "mods/interiors-1.21.1-neoforge-0.6.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/interiors-1.21.1-neoforge-0.6.1.jar",
+      "sha256": "0d1326fb8b67623ae1c69a63b788dcdcecaf8df400c7d8e5e55ace79a5166fe5",
+      "size": 486912
+    },
+    {
+      "path": "mods/iris-flywheel-compat-NeoForge-2.4.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/iris-flywheel-compat-NeoForge-2.4.0.jar",
+      "sha256": "f5351cf9a838ae1624fcda78a8734b52cfde20de824db30e3f00dd00b9128ec8",
+      "size": 907133
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+      "size": 2540723
+    },
+    {
+      "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
+      "size": 7104181
+    },
+    {
+      "path": "mods/kotlinforforge-5.13.0-all.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/kotlinforforge-5.13.0-all.jar",
+      "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+      "size": 7364729
+    },
+    {
+      "path": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/lambdynamiclights-4.8.12%2B1.21.1.jar",
+      "sha256": "2f772b6be0efbd7894fb5414a285261c7af301df6ea94596720053ef4722c7bf",
+      "size": 2023379
+    },
+    {
+      "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+      "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
+      "size": 774220
+    },
+    {
+      "path": "mods/lithosphere-1.9.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/lithosphere-1.9.jar",
+      "sha256": "08eeaf3199e6436e7d6d94474a8cc9475d5930c1d890caebb891af6907f24d21",
+      "size": 1178986
+    },
+    {
+      "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/lithostitched-1.8.1-neoforge-21.1.jar",
+      "sha256": "e0da669fa5facc61a09b9b7bae21b322993de1fcd1eb05787adffb7309598cca",
+      "size": 1023751
+    },
+    {
+      "path": "mods/ly-clumps-v1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/ly-clumps-v1.0.2.jar",
+      "sha256": "7f0e9417e8287a4082f1b80c3fba2c267559bda925bb5e6d2b4e0b7044d0a6aa",
+      "size": 143704
+    },
+    {
+      "path": "mods/mezz_config-1.21.1-neoforge-0.7.5-standalone.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/mezz_config-1.21.1-neoforge-0.7.5-standalone.jar",
+      "sha256": "6b4e8b2ca151756585672ca5dabf0ecab7df64f09f612d469bcbd9132e6aa6ec",
+      "size": 347842
+    },
+    {
+      "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+      "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
+      "size": 643128
+    },
+    {
+      "path": "mods/moreculling-neoforge-1.21.1-1.0.11.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/moreculling-neoforge-1.21.1-1.0.11.jar",
+      "sha256": "fbde3e7f2d0489c465c6b9f1642e53b9ef9b07126b505ab0193fa8679f0466e1",
+      "size": 337255
+    },
+    {
+      "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+      "size": 73938
+    },
+    {
+      "path": "mods/noisiumed-3.0.7-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/noisiumed-3.0.7-neoforge-1.21.1.jar",
+      "sha256": "04539ea4a57c9cf586b8fff8e3f91a4713abb8e66c5c728dd32977e32c57c3a7",
+      "size": 60340
+    },
+    {
+      "path": "mods/particlerain-4.0.5+1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/particlerain-4.0.5%2B1.21.1-neoforge.jar",
+      "sha256": "ca265f049e0ee3624c00afb7a2f7d673c2e2723c87f7751e0209512948e90b2a",
+      "size": 626924
+    },
+    {
+      "path": "mods/reeses-sodium-options-neoforge-2.2.9+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/reeses-sodium-options-neoforge-2.2.9%2Bmc1.21.1.jar",
+      "sha256": "786acfa0f65c63ad7383c8ee09b652e8a81c6713966d1b544edbd921d9688b1b",
+      "size": 266884
+    },
+    {
+      "path": "mods/Resourcify (1.21.1-neoforge)-1.8.8.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/Resourcify%20(1.21.1-neoforge)-1.8.8.jar",
+      "sha256": "1589259e7c6adfcd742c829ee607b49345f569b07c7e771281b2ec2a744d8824",
+      "size": 2978311
+    },
+    {
+      "path": "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar",
+      "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24",
+      "size": 76369
+    },
+    {
+      "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sable-neoforge-1.21.1-2.0.6.jar",
+      "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
+      "size": 12986135
+    },
+    {
+      "path": "mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+      "sha256": "ba10444a9ad39e84976b731a1048ee97ab16f378a1a0e71f4a3f3f817f774bd8",
+      "size": 1905793
+    },
+    {
+      "path": "mods/sliceanddice-4.3.4-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sliceanddice-4.3.4-neoforge.jar",
+      "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201",
+      "size": 1356389
+    },
+    {
+      "path": "mods/sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sodium-extra-neoforge-0.9.7%2Bmc1.21.1.jar",
+      "sha256": "87813933edd3779fbce43784e855f464586ae876d3984290a106eb11dbdf41b8",
+      "size": 483383
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.15+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sodium-neoforge-0.8.15%2Bmc1.21.1.jar",
+      "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
+      "size": 1298426
+    },
+    {
+      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "sha256": "3d5d0bc3912b3a340431fbee6540152a73f78d17c5e32b3f2e717e3a0d743988",
+      "size": 1377347
+    },
+    {
+      "path": "mods/sophisticatedcore-1.21.1-1.5.51.2541.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sophisticatedcore-1.21.1-1.5.51.2541.jar",
+      "sha256": "ef6e14b21f58708e791624a4117ea9fad2ecd19411f7ab20449e26301a106dfc",
+      "size": 1888179
+    },
+    {
+      "path": "mods/SSRD-2.1.1-beta-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/SSRD-2.1.1-beta-1.21.1.jar",
+      "sha256": "18fb76315fa068075086ff529ca59a20fba5ef7d4c151ad724e7c8c0c6b4cdef",
+      "size": 104822
+    },
+    {
+      "path": "mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "sha256": "514959b570a7bf60a48a7fff6ca5dfe45c682a9bbe2b5ff4f4e5ca4154a4f0d5",
+      "size": 3477966
+    },
+    {
+      "path": "mods/tracks_plus-1.0.5.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/tracks_plus-1.0.5.jar",
+      "sha256": "b2a8cb466cfce2cbf0078e713ae0500c332aed95b4e1819d17e3539282d8515b",
+      "size": 610174
+    },
+    {
+      "path": "mods/veil-neoforge-1.21.1-4.6.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/veil-neoforge-1.21.1-4.6.0.jar",
+      "sha256": "c0a3ee1ac776a8fa1a2cde78722964265fd7bc51bb2d166d46b09765f9c9211d",
+      "size": 3408731
+    },
+    {
+      "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "sha256": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
+      "size": 1427078
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+      "sha256": "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f",
+      "size": 1118651
+    },
+    {
+      "path": "mods/zoomify-neoforge-1.5.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/zoomify-neoforge-1.5.0.jar",
+      "sha256": "d21955b3ca75e61ac3de8c9b25faa27b729ceeb1d71b950d965c38d4e6abd2f6",
+      "size": 462903
     }
   ]
 }
