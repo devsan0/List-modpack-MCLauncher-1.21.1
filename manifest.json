@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packName": "Asymptote",
-  "packVersion": "1.0.3",
+  "packVersion": "1.0.4",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.268",
-  "changelog": "Удалены конфиги отсутствующих модов и .bak-файлы (21 файл). Всего файлов: 178 (65 модов + 113 конфигов).",
+  "changelog": "Исправлены размеры и SHA-256 конфигов после перевода репозитория на побайтовый checkout. Всего файлов: 178 (65 модов + 113 конфигов).",
   "files": [
     {
       "path": "mods/architectury-13.0.12-neoforge.jar",
@@ -399,14 +399,14 @@
     {
       "path": "config/aeronautics-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/aeronautics-client.toml",
-      "sha256": "27ff265934c173ba8a925505f3a1423bbe20cd5adbf8410bb6c921e318b62e6a",
-      "size": 97
+      "sha256": "8d41a8e549a15100345effd3c49bef8a83af14cfde829223146b2f8e04257dc3",
+      "size": 94
     },
     {
       "path": "config/aeronautics-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/aeronautics-server.toml",
-      "sha256": "a9302b0253e494e7d80f0a2785bf4514b0b67da85796437ca032482db62be514",
-      "size": 3066
+      "sha256": "733a50c4a935c18257572c88cf0df06e85978671930984248d4dac1ffdfb6b19",
+      "size": 2958
     },
     {
       "path": "config/badoptimizations.txt",
@@ -417,8 +417,8 @@
     {
       "path": "config/c2me.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/c2me.toml",
-      "sha256": "079d6b0b9493fb03d9801917b3eb912843369ff772e46e41960cffe1857a0abc",
-      "size": 12468
+      "sha256": "91919b01d2db9eb86c6db2b50897b99662dc84fe7da5cae7aa1a81443436158f",
+      "size": 12204
     },
     {
       "path": "config/chat_heads.json5",
@@ -429,68 +429,68 @@
     {
       "path": "config/climbable_ropes-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/climbable_ropes-client.toml",
-      "sha256": "f9bfb0bbfc40e8bf7069010c6d1d5c9536b493377fb9ec3529338d7a0e35f5ab",
-      "size": 331
+      "sha256": "0365625dc96236721e74d72f035fb01ec71ea2b0f925913dd82330d5017ade8c",
+      "size": 323
     },
     {
       "path": "config/climbable_ropes-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/climbable_ropes-server.toml",
-      "sha256": "54c68b969f18965c7fd3c57aa147ef659a89187cedf73d48fb5bfb598ce81242",
-      "size": 2731
+      "sha256": "f72f094ea3c2af730edcadf11e4d883ec348acae5dfff66984ca3bc19a7d4bf2",
+      "size": 2658
     },
     {
       "path": "config/copycats-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/copycats-client.toml",
-      "sha256": "381f51308cca7e8aaa1aebb9253a6be686f74ebc70d4da39dd7750d2ca2e9598",
-      "size": 340
+      "sha256": "e315dbb97d8623bcb779383e2b58d22cf2c65b7ca239f73cb34660ee077fecfb",
+      "size": 331
     },
     {
       "path": "config/copycats-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/copycats-common.toml",
-      "sha256": "4554d0df9a25e4f58c07df938806bb435fa2556263b60537bcd8f3f3cd28f1c3",
-      "size": 2165
+      "sha256": "14818ac4ed5c487630e917c6bcbb986b6dfad26357111cdb4619ad5456b3a46e",
+      "size": 2091
     },
     {
       "path": "config/copycats-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/copycats-server.toml",
-      "sha256": "3a2e328d298b0ef379673beffa566eda2d92b4f1d0e00425573b59f0ea66e646",
-      "size": 363
+      "sha256": "dac18a20718319d6556a7b2709d8f7a64b5da718d2b05ab9d32604087860322a",
+      "size": 351
     },
     {
       "path": "config/create_connected-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_connected-common.toml",
-      "sha256": "0c352f9d7c4bcf09d676222a1cd1cba8689b0dd1ca0847ff90427bae620a5ec6",
-      "size": 1753
+      "sha256": "5e18ed787b1fb0fcd23abcc4baf7f73f5ebcf73f369bf1102ba251569fd06fd4",
+      "size": 1687
     },
     {
       "path": "config/create_connected-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_connected-server.toml",
-      "sha256": "e2459ed5488a8abe79b0987c7527655c6fcc4677b15231fb5b630298b0119d4b",
-      "size": 2081
+      "sha256": "5b0f4cdc30aac70ead5b98c9768e0aa39868141b999cfcdebc3e49f18a8ac9eb",
+      "size": 2005
     },
     {
       "path": "config/create_high_seas-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_high_seas-client.toml",
-      "sha256": "bed814b3afd21f372f4e16881c35141609b4f6fad0241b65087f87d4ab312cbd",
-      "size": 558
+      "sha256": "65b365b709b1eb3c2c73357dbd9fc6d6820b894add6a994047ad320660a195c5",
+      "size": 547
     },
     {
       "path": "config/create_high_seas-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_high_seas-server.toml",
-      "sha256": "7d64b2998042abab0dc1864b10e16198f4435c7a5ed8362f86872642b6d2e895",
-      "size": 3245
+      "sha256": "a409feef3bd7d31a7632576564f595a360672d8112d0f2088d6be32dce6581f5",
+      "size": 3142
     },
     {
       "path": "config/create_radar-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_radar-client.toml",
-      "sha256": "2699cc52d9e9b788db365d17a73cfd1a2e57d912a3c3734b5c7da00fcbebb45f",
-      "size": 3346
+      "sha256": "817347288c8082b0a2da18e381d80548b6c6b86ffcb2b820ffdd54f600205d83",
+      "size": 3215
     },
     {
       "path": "config/create_radar-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_radar-server.toml",
-      "sha256": "4e52a9e0e03c6022998f2c238d741c21a1ab5a2af881b0536422236143b7f2db",
-      "size": 13591
+      "sha256": "71ff8ec9b5ce7861234d9f0c8f16c85deef84c941e5fd7d37d41f688b18ab8cf",
+      "size": 13107
     },
     {
       "path": "config/create_submarine_client_state.json",
@@ -501,20 +501,20 @@
     {
       "path": "config/create_submarine-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_submarine-client.toml",
-      "sha256": "5c7af195d885107729dcf4dd68288d2ad35474353292bc95f8cdd232c44d7e37",
-      "size": 641
+      "sha256": "a3141f05fe2670aab00b98bec8f784ab4b5f71b407c6fd06705deb6bab7ca6b4",
+      "size": 631
     },
     {
       "path": "config/create_submarine-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_submarine-common.toml",
-      "sha256": "3b1088a5f02593eb86fcc8178adc98817998624b68c7071f7b6c458e171800ff",
-      "size": 513
+      "sha256": "e31da8f562e25b795290050d93e11b392dbaf8b4e6f40d271f449f479ad48662",
+      "size": 502
     },
     {
       "path": "config/create_submarine-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_submarine-server.toml",
-      "sha256": "6b0af04332c9a5e4fac2b2df5db06a06a1cb5f5922fcdf8a6613741ef7fc8f9c",
-      "size": 3702
+      "sha256": "629203e657e82f3baa7bf5fe233c168cda7232681e2001e2b2eb143ef401413c",
+      "size": 3614
     },
     {
       "path": "config/create_the_air_wars_tab_items.json",
@@ -525,92 +525,92 @@
     {
       "path": "config/create_the_air_wars-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_the_air_wars-client.toml",
-      "sha256": "1032370ab7b16bf807532cf804fddb7f5bc0167978329de79cc9182f90d856a0",
-      "size": 581
+      "sha256": "a92fc284e4c51a5df221d9edc7327daaaf1a5f3a65d72a715bce4ac5d40a2f38",
+      "size": 564
     },
     {
       "path": "config/create_the_air_wars-radar.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_the_air_wars-radar.toml",
-      "sha256": "b48978668ab705861c585eb68ca00f03126b361c721cf99ce42d39b4771ec64b",
-      "size": 337
+      "sha256": "638620e1456a8af4dca1fa32d6c2212e4752ab695bac53785f46dbe277a137c4",
+      "size": 327
     },
     {
       "path": "config/create_the_air_wars-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_the_air_wars-server.toml",
-      "sha256": "da861bff88ba6e2bb7d950287b355547deb4d9ca1006835a87981bdabe186b07",
-      "size": 678
+      "sha256": "c96379be1700f000d34eb26ff767cd5a0ea0b419392af26ef5ce014221e8e4af",
+      "size": 662
     },
     {
       "path": "config/createbigcannons-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/createbigcannons-client.toml",
-      "sha256": "2d14d343a8fb8130c42d1b7bc9116d1646f74d9a0877d796892c6ec3b666b2b6",
-      "size": 3754
+      "sha256": "a97b8ef8b0501c855edd8726b2bc869772fa0f15972d1516cbb481070428eb23",
+      "size": 3579
     },
     {
       "path": "config/createbigcannons-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/createbigcannons-server.toml",
-      "sha256": "f9b43150ae555d8c43f6a65f41a0c3b31dc344eb01c7f6b2608fd0a016294b0c",
-      "size": 11776
+      "sha256": "ed1f99827104bc23ebb8b1fbaa42dd7c298cbd0ac7c7068a115bb8247ffc1e01",
+      "size": 11395
     },
     {
       "path": "config/create-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create-client.toml",
-      "sha256": "cce3eab1a290cc1f0eada00031f0577f661f883aee3438cf1139283c65d1f319",
-      "size": 4795
+      "sha256": "16774bad3d5684a5ecfb6e9e9a8ca5c158fbc8bb3c97568af830be925e6d3d2a",
+      "size": 4648
     },
     {
       "path": "config/create-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create-common.toml",
-      "sha256": "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140",
-      "size": 153
+      "sha256": "1c632f62c30f4e1223669267196d2ff1a2c03e400bf565ff4fe81e20c7cd2bdf",
+      "size": 146
     },
     {
       "path": "config/createdieselgenerators-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/createdieselgenerators-client.toml",
-      "sha256": "f3b30ea12492b036946aa4a001f3b3b1a65d611e0fd345e77b51a4eb55cd6114",
-      "size": 165
+      "sha256": "ad918d34c7a71c6138632525163a6e2975831ee19fb27814ba403eef45ea2bb6",
+      "size": 160
     },
     {
       "path": "config/createdieselgenerators-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/createdieselgenerators-common.toml",
-      "sha256": "9745e0b82765ee9ac86c4340a941e1f26c10b2da19296928d99169fc36dfea1a",
-      "size": 407
+      "sha256": "be7551d5b0d7f454c5fb33539429e3a389343f80eb2af6de95bde442a13b9c92",
+      "size": 398
     },
     {
       "path": "config/createdieselgenerators-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/createdieselgenerators-server.toml",
-      "sha256": "aa091275a2ce5469c65cc00293ac36bf6ac8ca0529e20f2859424f586aa6472c",
-      "size": 1746
+      "sha256": "d4204aacde6f340fe53025ee17d1183ce122f905a1b7fca99904a5e055241d81",
+      "size": 1702
     },
     {
       "path": "config/creategoggles-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/creategoggles-client.toml",
-      "sha256": "a7388317bf092e58a7a4aee6bf6ee22f6a2ae5adaabff30e6ca07b3260eeee42",
-      "size": 224
+      "sha256": "a006214121ced9bf7cb1737fb0d15cf4acbda45e2ee173e1e32e6b848c8d31f9",
+      "size": 218
     },
     {
       "path": "config/creategoggles-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/creategoggles-common.toml",
-      "sha256": "674d0b72918889f050aeac9d59890f35330c833df1c93b35dd4a797020a43c40",
-      "size": 349
+      "sha256": "eab90898a8cff0ada8ebf541433079f5794141bf5195d953a25b9180f082fe18",
+      "size": 341
     },
     {
       "path": "config/createpropulsion-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/createpropulsion-client.toml",
-      "sha256": "39029971c31577711bdaa9acb85b5f4d1ecd08a7c82240e05c9a164bb70aa231",
-      "size": 2426
+      "sha256": "8356c9f9a3a1cd352dbd9749d3b9b2f9d20b507b760db7d22bbfa4952d4bcf6b",
+      "size": 2347
     },
     {
       "path": "config/createpropulsion-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/createpropulsion-common.toml",
-      "sha256": "2a88313425c9fee279b5a00b3c94d926a20cee21f119e7356dec120106d8b84b",
-      "size": 49980
+      "sha256": "1934b8df8f653b0780a75f05862382cab4ead7ec8ff915fbf33be47a92e45420",
+      "size": 48259
     },
     {
       "path": "config/create-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create-server.toml",
-      "sha256": "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270",
-      "size": 16890
+      "sha256": "f1a3edd31cdcf2b602b7d51d1fe8ba5e88d6403580ba382ba4cbfab1ecb3a365",
+      "size": 16286
     },
     {
       "path": "config/createtree/skill_tree.json",
@@ -621,20 +621,20 @@
     {
       "path": "config/createtree-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/createtree-server.toml",
-      "sha256": "652de2eb2a53c45f13586383171033d38fc024dc50a349dd42538d8f1a4690f3",
-      "size": 1897
+      "sha256": "424a4d295bca2532406b72841c3fad1f6d0f5bd386b1c2e1305f651ee367a4e6",
+      "size": 1836
     },
     {
       "path": "config/dhturbo-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/dhturbo-common.toml",
-      "sha256": "c9482278848752b659773f8cfaadac1bd95bc860500a87fc39bfb377413942c9",
-      "size": 3653
+      "sha256": "97a6b931bd582319aab9ae22c2062dc60a32a05906aea21462a71b69e90bbfb0",
+      "size": 3599
     },
     {
       "path": "config/DistantHorizons.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/DistantHorizons.toml",
-      "sha256": "311727c98a1fa2b8dff3304ede78c1538b31252014b3c9992e93813bd96810cd",
-      "size": 39179
+      "sha256": "7feb8344957f11b8e7e6e0fc5558663acb1d5f48bba39d4192542dc66ab1f8ce",
+      "size": 38168
     },
     {
       "path": "config/dynamic_fps.json",
@@ -657,20 +657,20 @@
     {
       "path": "config/ferritecore-mixin.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/ferritecore-mixin.toml",
-      "sha256": "1356f9d52b2dcb2afa5a593e53c286d9c1c3778a6f8b1cf761953b185b7dce78",
-      "size": 1603
+      "sha256": "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686",
+      "size": 1579
     },
     {
       "path": "config/flywheel-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/flywheel-client.toml",
-      "sha256": "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8",
-      "size": 637
+      "sha256": "9a8019a2819cf8f27a30c0788b458ed7e9b6d749faea23d8feafa0424c4bb568",
+      "size": 623
     },
     {
       "path": "config/fml.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/fml.toml",
-      "sha256": "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825",
-      "size": 1550
+      "sha256": "cc127c6067eb9e23289edc1c774afd71456456eef06c688af6731a72d3bba5e5",
+      "size": 1518
     },
     {
       "path": "config/fzzy_config/keybinds.toml",
@@ -687,8 +687,8 @@
     {
       "path": "config/iris.properties",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/iris.properties",
-      "sha256": "1525ce3787d9bb2911c81ef50705479c549b06c02d78de65e72eaee3e77599e6",
-      "size": 296
+      "sha256": "cfbc731a3d4f82ad1e6431c3bd76213ce0d069f02e45b67d2c17650e42d4a57d",
+      "size": 287
     },
     {
       "path": "config/iris-excluded.json",
@@ -699,8 +699,8 @@
     {
       "path": "config/irisflw-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/irisflw-client.toml",
-      "sha256": "d4337f746eae3c32bbb0965992a7db1c3b25b01f104c4a47213a1f1f544f67da",
-      "size": 729
+      "sha256": "b4bef9c640b01cebf7d8c1883b612d4b56b624df7438e2d718773a8321030de0",
+      "size": 720
     },
     {
       "path": "config/jei/blacklist.json",
@@ -711,44 +711,44 @@
     {
       "path": "config/jei/client/default/jei-client.ini",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/jei/client/default/jei-client.ini",
-      "sha256": "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54",
-      "size": 16999
+      "sha256": "08c99b0664902e0d5e003c1596f756a67da47feb0d0c1dd0d42e2f457061aaf3",
+      "size": 16551
     },
     {
       "path": "config/jei/client/default/jei-colors.ini",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/jei/client/default/jei-colors.ini",
-      "sha256": "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7",
-      "size": 1655
+      "sha256": "1372b094bf8f1d444f04cf4da7f9dc05c445d7ab5b3f73ecd7cfbef79ccad1d7",
+      "size": 1639
     },
     {
       "path": "config/jei/client/default/jei-debug.ini",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/jei/client/default/jei-debug.ini",
-      "sha256": "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806",
-      "size": 1174
+      "sha256": "6fbae6db21c604fa008d2e4a696789c1fd2fccdbc741194c8fdfb3f1cd8bdc05",
+      "size": 1138
     },
     {
       "path": "config/jei/client/default/jei-mod-id-format.ini",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/jei/client/default/jei-mod-id-format.ini",
-      "sha256": "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1",
-      "size": 863
+      "sha256": "e64349cae34367965848d7fb390dcd6a52d23c012c4711005a70084d958cee67",
+      "size": 847
     },
     {
       "path": "config/jei/client/recipe-category-sort-order.ini",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/jei/client/recipe-category-sort-order.ini",
-      "sha256": "b5d6eb8672e74491a46d6fa7fc7e345dfbb31a96c3fa55f00c2e194d563d0f99",
-      "size": 1719
+      "sha256": "0beff4ded9b79586f44f9fc23d4854437daf7270c1021b1c0e3d54e157787e0f",
+      "size": 1653
     },
     {
       "path": "config/jei/server/world/default/jei-server.ini",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/jei/server/world/default/jei-server.ini",
-      "sha256": "8d8225fc76ea4918d7847badf319ec4d0fca4263e12f6df56f9aa5025403f117",
-      "size": 1205
+      "sha256": "0da8ebae5580d67305de494cbbabae42dcfea75304da682313ce4a444b30c828",
+      "size": 1183
     },
     {
       "path": "config/lambdynlights.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/lambdynlights.toml",
-      "sha256": "87242c2888762456ad98c5ca1faa14ccd16b5cb78dea2f2154e3e921817120d2",
-      "size": 7119
+      "sha256": "5aa1ceb94c6196d903f9f52e1408c300328206fd2033acaeae7f347518e7b229",
+      "size": 6842
     },
     {
       "path": "config/lithium.properties",
@@ -765,14 +765,14 @@
     {
       "path": "config/mezz_config/client/default/settings.ini",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/mezz_config/client/default/settings.ini",
-      "sha256": "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249",
-      "size": 1452
+      "sha256": "1ea4410cacf1baa6ee372daf59d4c5989ad944c0eaf26f043d702f13bad204b1",
+      "size": 1414
     },
     {
       "path": "config/modernfix-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/modernfix-common.toml",
-      "sha256": "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7",
-      "size": 105
+      "sha256": "ee24e2b1bc100942a1c605f996255742cd6a5bb3662877aa906bc301100ccf27",
+      "size": 103
     },
     {
       "path": "config/modernfix-mixins.properties",
@@ -795,26 +795,26 @@
     {
       "path": "config/neoforge-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/neoforge-client.toml",
-      "sha256": "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0",
-      "size": 578
+      "sha256": "a5f0eb38f8daf8574f7672a8393a0ab5c668d6ec6e7ae43fc8669e928786929d",
+      "size": 570
     },
     {
       "path": "config/neoforge-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/neoforge-common.toml",
-      "sha256": "8575eb5db529376141370dc9cf80bc762c4c70c22f538d3c89254b592e329f73",
-      "size": 1050
+      "sha256": "0f6d56b78517db000f8326f434f10c3c6ebcb5504fe632123e8e740df397805b",
+      "size": 1034
     },
     {
       "path": "config/neoforge-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/neoforge-server.toml",
-      "sha256": "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f",
-      "size": 1177
+      "sha256": "0f1415d7fef6d7f6194275501d500b633dd3310aea40d64128edd1b096372f60",
+      "size": 1167
     },
     {
       "path": "config/offroad-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/offroad-server.toml",
-      "sha256": "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b",
-      "size": 1167
+      "sha256": "7dda83d4436419564b495e65b4123ab8453eb926cdd8dabc526e41d3ace6bf40",
+      "size": 1128
     },
     {
       "path": "config/particlerain/config.json",
@@ -825,8 +825,8 @@
     {
       "path": "config/ponder-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/ponder-client.toml",
-      "sha256": "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba",
-      "size": 635
+      "sha256": "57fe579bf4cdbcab6c6702dc0dad2727b899f07f28fea686bca1e4b25b20bbfb",
+      "size": 615
     },
     {
       "path": "config/resourcify.json",
@@ -837,38 +837,38 @@
     {
       "path": "config/ritchiesprojectilelib-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/ritchiesprojectilelib-server.toml",
-      "sha256": "793c05c7f9975032f536f7b9702a4f892b8beb31e641af1f12ee9c96aed4d013",
-      "size": 710
+      "sha256": "0118936ae0375d6c318582b47e0cf631540ba683d4a5db25a3ca7f090eda54c1",
+      "size": 690
     },
     {
       "path": "config/sable-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sable-client.toml",
-      "sha256": "5f816a5d7d32cc56ff3f26e3adbb25c6bfea6d81aba088cca9e00d42d73753e4",
-      "size": 946
+      "sha256": "0dd32460fb2fc6a4e438784924c377f11ba416732be1daff68c951e2e197d42d",
+      "size": 925
     },
     {
       "path": "config/sable-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sable-common.toml",
-      "sha256": "43d5cdfc1997a8aaabfc301e746b773319999d348661a1a7a04b37a70fda93c1",
-      "size": 2243
+      "sha256": "0614f722541191b6ddcfb686f97d5ea9a3280d32f8e0607c0d31dffe9a2dc5d7",
+      "size": 2199
     },
     {
       "path": "config/sable-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sable-server.toml",
-      "sha256": "9c3e9012ea23ca1449fdfc7df7a8134d4f0f2eacc46f8f8c1ab9ccb2b4510783",
-      "size": 328
+      "sha256": "086c61695c31826b3fbcd4e5f55be8f42c3e4f25d6e1d3ffb680588a7457d2bc",
+      "size": 322
     },
     {
       "path": "config/simulated-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/simulated-client.toml",
-      "sha256": "aaeeaedb8179a8e2404a468c0b62fee76dd5becb6c87d870f206733e20009991",
-      "size": 1045
+      "sha256": "944ba0d36dfe00436e814fffd736acdd51292da18a01a060ea6ffbcf3dc7388b",
+      "size": 1009
     },
     {
       "path": "config/simulated-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/simulated-server.toml",
-      "sha256": "fbcf40465f120ceac12fdc297e8e196ca2774936406404165402d94009f0e53c",
-      "size": 7249
+      "sha256": "74ceaca226933e2471df76e5f6a8b1d0e2e339754419fd7c0c8f37fb3b90d243",
+      "size": 7015
     },
     {
       "path": "config/skinlayers.json",
@@ -879,14 +879,14 @@
     {
       "path": "config/sliceanddice-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sliceanddice-client.toml",
-      "sha256": "3a5b0f383352483c0afb34cad7800ab7757b70d0028e6edbdb4c67b1762b829d",
-      "size": 29
+      "sha256": "765cd3bbbdd6ac865481befc841cf5a494412927d91857eb7561b213aad424d2",
+      "size": 27
     },
     {
       "path": "config/sliceanddice-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sliceanddice-common.toml",
-      "sha256": "8c17330d9f9804cd1540b0f442c7f7b7d1dbd3ccb3e22f6c4af222753ffd49ac",
-      "size": 475
+      "sha256": "2243b6025389c25e688c28231f4a68342da76f14d1d2da9e601c275203d6708f",
+      "size": 451
     },
     {
       "path": "config/sodiumdynamiclights-client.toml",
@@ -903,8 +903,8 @@
     {
       "path": "config/sodium-extra-options.json",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sodium-extra-options.json",
-      "sha256": "3e45258c3103e16f128a11f421bdd00745ec74c017aa8f60e0610efd6f5f0dbf",
-      "size": 2175
+      "sha256": "0890e10174687c70bdc5857a4d7e6e925958d77ba42941718f4c12fb16592749",
+      "size": 2174
     },
     {
       "path": "config/sodium-fingerprint.json",
@@ -927,32 +927,32 @@
     {
       "path": "config/sophisticatedbackpacks-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sophisticatedbackpacks-common.toml",
-      "sha256": "390cb983090cdc5ba9013c0551fcde8ecf579040f970e33de5ecfc500841cb7f",
-      "size": 118
+      "sha256": "ce60ba4ebdbb1ba959f3ee6be206f84f2221b8dc436140c92cda412ef33f10e6",
+      "size": 114
     },
     {
       "path": "config/sophisticatedbackpacks-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sophisticatedbackpacks-server.toml",
-      "sha256": "4db5f73f548139eb189b58dd95d9d78959814ff7738798fa6c0a556da23a9e4a",
-      "size": 24167
+      "sha256": "a326681a138d06e4f8edac3cab17316b2c8f1e245d8aef09879bdbe28a7c17f5",
+      "size": 23535
     },
     {
       "path": "config/sophisticatedcore-client.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sophisticatedcore-client.toml",
-      "sha256": "12f65a872b73c931b0a192d7e95c7d89f7ef7f1fd33f3ee7ff6bbda12fb8845f",
-      "size": 478
+      "sha256": "467c9ffc84322873121a2e109258245030ec4d0608b7181a739681ce685a63c9",
+      "size": 469
     },
     {
       "path": "config/sophisticatedcore-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/sophisticatedcore-common.toml",
-      "sha256": "ddfd2b40a174d798f0236c3c8931957c70c35549ec3a4485be0bd7d97caa22dd",
-      "size": 130
+      "sha256": "27aec200d7e8d144022f82f9378c271af2adcc3ed7e8cfd201bece9455049709",
+      "size": 125
     },
     {
       "path": "config/ssrd-common.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/ssrd-common.toml",
-      "sha256": "39bc0883859b0fbe2b735f4db7d2f5d4451ca311746823f78230606916736008",
-      "size": 417
+      "sha256": "9b75828543ed2b8cc5804eabecdc28262297a90d6f0e8e771d64ff779a69e3c9",
+      "size": 405
     },
     {
       "path": "config/submarine_hull.json",
@@ -993,8 +993,8 @@
     {
       "path": "config/tracks-server.toml",
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/tracks-server.toml",
-      "sha256": "5670de4aa967e03b3ccdc4feb44e9f68656204051b68cac5ec993d349036afdf",
-      "size": 140
+      "sha256": "e7d06e98aee80706a60a8e54887c8c37395103a98c33d03c86f986bb184dfe9f",
+      "size": 137
     },
     {
       "path": "config/transition.json",
