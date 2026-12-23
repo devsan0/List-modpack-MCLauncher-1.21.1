@@ -1,400 +1,1204 @@
 {
   "schemaVersion": 1,
   "packName": "Asymptote",
-  "packVersion": "1.0.1",
+  "packVersion": "1.0.2",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.268",
-  "changelog": "Обновлён список модов: 65 шт. (обновление Sodium до 0.8.15)",
+  "changelog": "Добавлены конфиги (134 файла). Всего файлов: 199 (65 модов + 134 конфига).",
   "files": [
     {
       "path": "mods/architectury-13.0.12-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/architectury-13.0.12-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods architectury-13.0.12-neoforge.jar",
       "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
       "size": 584731
     },
     {
       "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
       "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
       "size": 122050
     },
     {
       "path": "mods/bellsandwhistles-0.4.7-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/bellsandwhistles-0.4.7-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods bellsandwhistles-0.4.7-1.21.1.jar",
       "sha256": "a438cf2ea3a05120e12342484f1e12ca11526fbf4195d259ce1d7df8a9b3ffca",
       "size": 193619
     },
     {
       "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
       "sha256": "a04533b015e8e4d411d571c081c3ff7b28fb42ab6dea0046a3cde3e54166befd",
       "size": 3717706
     },
     {
       "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/chat_heads-0.15.7-neoforge-1.21.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods chat_heads-0.15.7-neoforge-1.21.jar",
       "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391",
       "size": 91948
     },
     {
       "path": "mods/climbable_ropes-2.2.3.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/climbable_ropes-2.2.3.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods climbable_ropes-2.2.3.jar",
       "sha256": "d227c3206393c86f03599df3c5336bb66846738496c39e95f7c7de1843524c3d",
       "size": 104389
     },
     {
       "path": "mods/cloth-config-15.0.166-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/cloth-config-15.0.166-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods cloth-config-15.0.166-neoforge.jar",
       "sha256": "a9e5a11956b9e1600a7a11565987e2903cf20ef1208554c2daf8e6bba73c130f",
       "size": 1164704
     },
     {
       "path": "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods copycats-3.0.11%2Bmc.1.21.1-neoforge.jar",
       "sha256": "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759",
       "size": 1805121
     },
     {
       "path": "mods/create_connected-1.3.4-mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_connected-1.3.4-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods create_connected-1.3.4-mc1.21.1.jar",
       "sha256": "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe",
       "size": 6806594
     },
     {
       "path": "mods/create_factory-0.7b-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_factory-0.7b-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods create_factory-0.7b-1.21.1.jar",
       "sha256": "a2dc0e9dd3c894e1373512035a6483701827a42e1f3da334da9457c124639f6e",
       "size": 212765
     },
     {
       "path": "mods/create_ltab-4.1.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_ltab-4.1.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods create_ltab-4.1.1.jar",
       "sha256": "46224ada0a0e4f9615d19faf34182b99a9806495605792dbe86893a7a52ec888",
       "size": 2894670
     },
     {
       "path": "mods/create_radar-5.1.3-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_radar-5.1.3-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods create_radar-5.1.3-1.21.1.jar",
       "sha256": "f06300fe8a5e663720f38944094b2f367d6912e15a4e1c6c0daf4369cb6d2c25",
       "size": 5736688
     },
     {
       "path": "mods/create_submarine-3.3.0.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_submarine-3.3.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods create_submarine-3.3.0.jar",
       "sha256": "99709e004c8a7a36cb3439c0200ffd0c8ff5d7ca4fb77d49f76395d803864ba1",
       "size": 8109785
     },
     {
       "path": "mods/create_the_air_wars-5.00.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_the_air_wars-5.00.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods create_the_air_wars-5.00.jar",
       "sha256": "09f87736350cc23eb578b9868d7767268ef748b1ede8a995c51ee788282e6c1c",
       "size": 21313903
     },
     {
       "path": "mods/create-1.21.1-6.0.10.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create-1.21.1-6.0.10.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods create-1.21.1-6.0.10.jar",
       "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
       "size": 19123767
     },
     {
       "path": "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create-aeronautics-bundled-1.21.1-1.3.3.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods create-aeronautics-bundled-1.21.1-1.3.3.jar",
       "sha256": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f",
       "size": 33133981
     },
     {
       "path": "mods/createbigcannons-5.11.7+mc.1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createbigcannons-5.11.7%2Bmc.1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods createbigcannons-5.11.7%2Bmc.1.21.1.jar",
       "sha256": "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca",
       "size": 3771506
     },
     {
       "path": "mods/createdieselgenerators-1.21.1-1.3.16.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createdieselgenerators-1.21.1-1.3.16.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods createdieselgenerators-1.21.1-1.3.16.jar",
       "sha256": "e04eba6ea9b959f0e8fdfe2aeceafd445ccd777a0a0e5aacd011123d49cdffcd",
       "size": 3155795
     },
     {
       "path": "mods/createframed-1.21.1-1.8.2.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createframed-1.21.1-1.8.2.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods createframed-1.21.1-1.8.2.jar",
       "sha256": "a1f0434f5485de5ba5683320ebca7b71841488421a5249641ae357dbeeb35283",
       "size": 2871366
     },
     {
       "path": "mods/creategoggles-1.21.1-6.1.1-[NEOFORGE].jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/creategoggles-1.21.1-6.1.1-%5BNEOFORGE%5D.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods creategoggles-1.21.1-6.1.1-%5BNEOFORGE%5D.jar",
       "sha256": "f08ff14c72ff15de9b3c87200ad06115ff48c73ac21458e038d6e137e162a907",
       "size": 180932
     },
     {
       "path": "mods/createliquidfuel-3.0.0-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createliquidfuel-3.0.0-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods createliquidfuel-3.0.0-1.21.1.jar",
       "sha256": "6b0ccd1579f59d13b927d7462a1f3c60b1069da967e54d3fb5629dbe2ff89216",
       "size": 21815
     },
     {
       "path": "mods/createpropulsion-2.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createpropulsion-2.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods createpropulsion-2.1.jar",
       "sha256": "87a303f6d47b6f9e3bec2f6acb3cc23fd7ee78963cf439255c5aad6665a08e1a",
       "size": 2185379
     },
     {
       "path": "mods/createtree-3.2.5.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createtree-3.2.5.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods createtree-3.2.5.jar",
       "sha256": "e0a931ae53ac01a107074b7c689af8bf0d672ba34986b64c1998587eaa3b60e9",
       "size": 218611
     },
     {
       "path": "mods/dhturbo-neoforge-1.21.1-1.6.7.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/dhturbo-neoforge-1.21.1-1.6.7.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods dhturbo-neoforge-1.21.1-1.6.7.jar",
       "sha256": "2dcd49f7ac15d8c355ecac2a34d4f91436c9d44e68fcd9820af91115944cdc7f",
       "size": 516237
     },
     {
       "path": "mods/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
       "sha256": "8aa2776478dbd6b1a7c549efb09f2ced757dc22acdbc11a3893e7a402b2860d3",
       "size": 30175105
     },
     {
       "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
       "sha256": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e",
       "size": 220193
     },
     {
       "path": "mods/emi_create_schematics-1.1.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/emi_create_schematics-1.1.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods emi_create_schematics-1.1.1.jar",
       "sha256": "d95aef00ea8f604cda518b97cb03eb2c21fb04b121014d55da3fdca4506f2231",
       "size": 228737
     },
     {
       "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods emi-1.1.24%2B1.21.1%2Bneoforge.jar",
       "sha256": "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c",
       "size": 1111538
     },
     {
       "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods entityculling-neoforge-1.12.3-mc1.21.1.jar",
       "sha256": "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4",
       "size": 1526850
     },
     {
       "path": "mods/ferritecore-7.0.3-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/ferritecore-7.0.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods ferritecore-7.0.3-neoforge.jar",
       "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
       "size": 121559
     },
     {
       "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
       "sha256": "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5",
       "size": 2392720
     },
     {
       "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
       "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
       "size": 368896
     },
     {
       "path": "mods/interiors-1.21.1-neoforge-0.6.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/interiors-1.21.1-neoforge-0.6.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods interiors-1.21.1-neoforge-0.6.1.jar",
       "sha256": "0d1326fb8b67623ae1c69a63b788dcdcecaf8df400c7d8e5e55ace79a5166fe5",
       "size": 486912
     },
     {
       "path": "mods/iris-flywheel-compat-NeoForge-2.4.0.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/iris-flywheel-compat-NeoForge-2.4.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods iris-flywheel-compat-NeoForge-2.4.0.jar",
       "sha256": "f5351cf9a838ae1624fcda78a8734b52cfde20de824db30e3f00dd00b9128ec8",
       "size": 907133
     },
     {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
       "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
       "size": 2540723
     },
     {
       "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods jei-1.21.1-neoforge-19.76.1.484.jar",
       "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
       "size": 7104181
     },
     {
       "path": "mods/kotlinforforge-5.13.0-all.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/kotlinforforge-5.13.0-all.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods kotlinforforge-5.13.0-all.jar",
       "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
       "size": 7364729
     },
     {
       "path": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/lambdynamiclights-4.8.12%2B1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods lambdynamiclights-4.8.12%2B1.21.1.jar",
       "sha256": "2f772b6be0efbd7894fb5414a285261c7af301df6ea94596720053ef4722c7bf",
       "size": 2023379
     },
     {
       "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
       "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
       "size": 774220
     },
     {
       "path": "mods/lithosphere-1.9.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/lithosphere-1.9.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods lithosphere-1.9.jar",
       "sha256": "08eeaf3199e6436e7d6d94474a8cc9475d5930c1d890caebb891af6907f24d21",
       "size": 1178986
     },
     {
       "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/lithostitched-1.8.1-neoforge-21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods lithostitched-1.8.1-neoforge-21.1.jar",
       "sha256": "e0da669fa5facc61a09b9b7bae21b322993de1fcd1eb05787adffb7309598cca",
       "size": 1023751
     },
     {
       "path": "mods/ly-clumps-v1.0.2.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/ly-clumps-v1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods ly-clumps-v1.0.2.jar",
       "sha256": "7f0e9417e8287a4082f1b80c3fba2c267559bda925bb5e6d2b4e0b7044d0a6aa",
       "size": 143704
     },
     {
       "path": "mods/mezz_config-1.21.1-neoforge-0.7.5-standalone.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/mezz_config-1.21.1-neoforge-0.7.5-standalone.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods mezz_config-1.21.1-neoforge-0.7.5-standalone.jar",
       "sha256": "6b4e8b2ca151756585672ca5dabf0ecab7df64f09f612d469bcbd9132e6aa6ec",
       "size": 347842
     },
     {
       "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
       "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
       "size": 643128
     },
     {
       "path": "mods/moreculling-neoforge-1.21.1-1.0.11.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/moreculling-neoforge-1.21.1-1.0.11.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods moreculling-neoforge-1.21.1-1.0.11.jar",
       "sha256": "fbde3e7f2d0489c465c6b9f1642e53b9ef9b07126b505ab0193fa8679f0466e1",
       "size": 337255
     },
     {
       "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
       "size": 73938
     },
     {
       "path": "mods/noisiumed-3.0.7-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/noisiumed-3.0.7-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods noisiumed-3.0.7-neoforge-1.21.1.jar",
       "sha256": "04539ea4a57c9cf586b8fff8e3f91a4713abb8e66c5c728dd32977e32c57c3a7",
       "size": 60340
     },
     {
       "path": "mods/particlerain-4.0.5+1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/particlerain-4.0.5%2B1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods particlerain-4.0.5%2B1.21.1-neoforge.jar",
       "sha256": "ca265f049e0ee3624c00afb7a2f7d673c2e2723c87f7751e0209512948e90b2a",
       "size": 626924
     },
     {
       "path": "mods/reeses-sodium-options-neoforge-2.2.9+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/reeses-sodium-options-neoforge-2.2.9%2Bmc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods reeses-sodium-options-neoforge-2.2.9%2Bmc1.21.1.jar",
       "sha256": "786acfa0f65c63ad7383c8ee09b652e8a81c6713966d1b544edbd921d9688b1b",
       "size": 266884
     },
     {
       "path": "mods/Resourcify (1.21.1-neoforge)-1.8.8.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/Resourcify%20(1.21.1-neoforge)-1.8.8.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods Resourcify%20(1.21.1-neoforge)-1.8.8.jar",
       "sha256": "1589259e7c6adfcd742c829ee607b49345f569b07c7e771281b2ec2a744d8824",
       "size": 2978311
     },
     {
       "path": "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar",
       "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24",
       "size": 76369
     },
     {
       "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sable-neoforge-1.21.1-2.0.6.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods sable-neoforge-1.21.1-2.0.6.jar",
       "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
       "size": 12986135
     },
     {
       "path": "mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
       "sha256": "ba10444a9ad39e84976b731a1048ee97ab16f378a1a0e71f4a3f3f817f774bd8",
       "size": 1905793
     },
     {
       "path": "mods/sliceanddice-4.3.4-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sliceanddice-4.3.4-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods sliceanddice-4.3.4-neoforge.jar",
       "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201",
       "size": 1356389
     },
     {
       "path": "mods/sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sodium-extra-neoforge-0.9.7%2Bmc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods sodium-extra-neoforge-0.9.7%2Bmc1.21.1.jar",
       "sha256": "87813933edd3779fbce43784e855f464586ae876d3984290a106eb11dbdf41b8",
       "size": 483383
     },
     {
       "path": "mods/sodium-neoforge-0.8.15+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sodium-neoforge-0.8.15%2Bmc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods sodium-neoforge-0.8.15%2Bmc1.21.1.jar",
       "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
       "size": 1298426
     },
     {
       "path": "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
       "sha256": "3d5d0bc3912b3a340431fbee6540152a73f78d17c5e32b3f2e717e3a0d743988",
       "size": 1377347
     },
     {
       "path": "mods/sophisticatedcore-1.21.1-1.5.51.2541.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/sophisticatedcore-1.21.1-1.5.51.2541.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods sophisticatedcore-1.21.1-1.5.51.2541.jar",
       "sha256": "ef6e14b21f58708e791624a4117ea9fad2ecd19411f7ab20449e26301a106dfc",
       "size": 1888179
     },
     {
       "path": "mods/SSRD-2.1.1-beta-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/SSRD-2.1.1-beta-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods SSRD-2.1.1-beta-1.21.1.jar",
       "sha256": "18fb76315fa068075086ff529ca59a20fba5ef7d4c151ad724e7c8c0c6b4cdef",
       "size": 104822
     },
     {
       "path": "mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods SubtleEffects-neoforge-1.21.1-1.15.3.jar",
       "sha256": "514959b570a7bf60a48a7fff6ca5dfe45c682a9bbe2b5ff4f4e5ca4154a4f0d5",
       "size": 3477966
     },
     {
       "path": "mods/tracks_plus-1.0.5.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/tracks_plus-1.0.5.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods tracks_plus-1.0.5.jar",
       "sha256": "b2a8cb466cfce2cbf0078e713ae0500c332aed95b4e1819d17e3539282d8515b",
       "size": 610174
     },
     {
       "path": "mods/veil-neoforge-1.21.1-4.6.0.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/veil-neoforge-1.21.1-4.6.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods veil-neoforge-1.21.1-4.6.0.jar",
       "sha256": "c0a3ee1ac776a8fa1a2cde78722964265fd7bc51bb2d166d46b09765f9c9211d",
       "size": 3408731
     },
     {
       "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
       "sha256": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
       "size": 1427078
     },
     {
       "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
       "sha256": "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f",
       "size": 1118651
     },
     {
       "path": "mods/zoomify-neoforge-1.5.0.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/zoomify-neoforge-1.5.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods zoomify-neoforge-1.5.0.jar",
       "sha256": "d21955b3ca75e61ac3de8c9b25faa27b729ceeb1d71b950d965c38d4e6abd2f6",
       "size": 462903
+    },
+    {
+      "path": "config/aeronautics-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config aeronautics-client.toml",
+      "sha256": "27ff265934c173ba8a925505f3a1423bbe20cd5adbf8410bb6c921e318b62e6a",
+      "size": 97
+    },
+    {
+      "path": "config/aeronautics-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config aeronautics-server.toml",
+      "sha256": "a9302b0253e494e7d80f0a2785bf4514b0b67da85796437ca032482db62be514",
+      "size": 3066
+    },
+    {
+      "path": "config/badoptimizations.txt",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config badoptimizations.txt",
+      "sha256": "9a78f6fee180ae4d08ea99f9eaba3ec00ee06887f1d171152b44f4de3596ee34",
+      "size": 3540
+    },
+    {
+      "path": "config/c2me.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config c2me.toml",
+      "sha256": "079d6b0b9493fb03d9801917b3eb912843369ff772e46e41960cffe1857a0abc",
+      "size": 12468
+    },
+    {
+      "path": "config/chat_heads.json5",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config chat_heads.json5",
+      "sha256": "e198750061411cf7fca624e38b894ca104ca2cf2c2940da0409ce4240dcc2503",
+      "size": 229
+    },
+    {
+      "path": "config/chunky/config.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config chunky config.json",
+      "sha256": "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8",
+      "size": 146
+    },
+    {
+      "path": "config/climbable_ropes-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config climbable_ropes-client.toml",
+      "sha256": "f9bfb0bbfc40e8bf7069010c6d1d5c9536b493377fb9ec3529338d7a0e35f5ab",
+      "size": 331
+    },
+    {
+      "path": "config/climbable_ropes-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config climbable_ropes-server.toml",
+      "sha256": "54c68b969f18965c7fd3c57aa147ef659a89187cedf73d48fb5bfb598ce81242",
+      "size": 2731
+    },
+    {
+      "path": "config/copycats-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config copycats-client.toml",
+      "sha256": "381f51308cca7e8aaa1aebb9253a6be686f74ebc70d4da39dd7750d2ca2e9598",
+      "size": 340
+    },
+    {
+      "path": "config/copycats-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config copycats-common.toml",
+      "sha256": "4554d0df9a25e4f58c07df938806bb435fa2556263b60537bcd8f3f3cd28f1c3",
+      "size": 2165
+    },
+    {
+      "path": "config/copycats-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config copycats-server.toml",
+      "sha256": "3a2e328d298b0ef379673beffa566eda2d92b4f1d0e00425573b59f0ea66e646",
+      "size": 363
+    },
+    {
+      "path": "config/create_chunk_cannons-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_chunk_cannons-common.toml",
+      "sha256": "d209d0627c8d41904a4798f5ec233d4b531875240e926e69e434c740c90f9190",
+      "size": 3455
+    },
+    {
+      "path": "config/create_connected-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_connected-common.toml",
+      "sha256": "0c352f9d7c4bcf09d676222a1cd1cba8689b0dd1ca0847ff90427bae620a5ec6",
+      "size": 1753
+    },
+    {
+      "path": "config/create_connected-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_connected-server.toml",
+      "sha256": "e2459ed5488a8abe79b0987c7527655c6fcc4677b15231fb5b630298b0119d4b",
+      "size": 2081
+    },
+    {
+      "path": "config/create_high_seas-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_high_seas-client.toml",
+      "sha256": "bed814b3afd21f372f4e16881c35141609b4f6fad0241b65087f87d4ab312cbd",
+      "size": 558
+    },
+    {
+      "path": "config/create_high_seas-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_high_seas-server.toml",
+      "sha256": "7d64b2998042abab0dc1864b10e16198f4435c7a5ed8362f86872642b6d2e895",
+      "size": 3245
+    },
+    {
+      "path": "config/create_radar-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_radar-client.toml",
+      "sha256": "2699cc52d9e9b788db365d17a73cfd1a2e57d912a3c3734b5c7da00fcbebb45f",
+      "size": 3346
+    },
+    {
+      "path": "config/create_radar-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_radar-server.toml",
+      "sha256": "4e52a9e0e03c6022998f2c238d741c21a1ab5a2af881b0536422236143b7f2db",
+      "size": 13591
+    },
+    {
+      "path": "config/create_submarine_client_state.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_submarine_client_state.json",
+      "sha256": "a5f2416c03148b49b88b51a5a8a415b61a083598f48f536c3f0ef919d71d16e2",
+      "size": 130
+    },
+    {
+      "path": "config/create_submarine-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_submarine-client.toml",
+      "sha256": "5c7af195d885107729dcf4dd68288d2ad35474353292bc95f8cdd232c44d7e37",
+      "size": 641
+    },
+    {
+      "path": "config/create_submarine-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_submarine-common.toml",
+      "sha256": "3b1088a5f02593eb86fcc8178adc98817998624b68c7071f7b6c458e171800ff",
+      "size": 513
+    },
+    {
+      "path": "config/create_submarine-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_submarine-server.toml",
+      "sha256": "6b0af04332c9a5e4fac2b2df5db06a06a1cb5f5922fcdf8a6613741ef7fc8f9c",
+      "size": 3702
+    },
+    {
+      "path": "config/create_the_air_wars_tab_items.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_the_air_wars_tab_items.json",
+      "sha256": "eb08d35d5c5bd11afb26b5886588a3f97bba66d6f3b86ebfb3816b7c92a9f7d6",
+      "size": 2421
+    },
+    {
+      "path": "config/create_the_air_wars-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_the_air_wars-client.toml",
+      "sha256": "1032370ab7b16bf807532cf804fddb7f5bc0167978329de79cc9182f90d856a0",
+      "size": 581
+    },
+    {
+      "path": "config/create_the_air_wars-radar.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_the_air_wars-radar.toml",
+      "sha256": "b48978668ab705861c585eb68ca00f03126b361c721cf99ce42d39b4771ec64b",
+      "size": 337
+    },
+    {
+      "path": "config/create_the_air_wars-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create_the_air_wars-server.toml",
+      "sha256": "da861bff88ba6e2bb7d950287b355547deb4d9ca1006835a87981bdabe186b07",
+      "size": 678
+    },
+    {
+      "path": "config/createbigcannons-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config createbigcannons-client.toml",
+      "sha256": "2d14d343a8fb8130c42d1b7bc9116d1646f74d9a0877d796892c6ec3b666b2b6",
+      "size": 3754
+    },
+    {
+      "path": "config/createbigcannons-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config createbigcannons-server.toml",
+      "sha256": "f9b43150ae555d8c43f6a65f41a0c3b31dc344eb01c7f6b2608fd0a016294b0c",
+      "size": 11776
+    },
+    {
+      "path": "config/create-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create-client.toml",
+      "sha256": "cce3eab1a290cc1f0eada00031f0577f661f883aee3438cf1139283c65d1f319",
+      "size": 4795
+    },
+    {
+      "path": "config/create-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create-common.toml",
+      "sha256": "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140",
+      "size": 153
+    },
+    {
+      "path": "config/createdieselgenerators-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config createdieselgenerators-client.toml",
+      "sha256": "f3b30ea12492b036946aa4a001f3b3b1a65d611e0fd345e77b51a4eb55cd6114",
+      "size": 165
+    },
+    {
+      "path": "config/createdieselgenerators-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config createdieselgenerators-common.toml",
+      "sha256": "9745e0b82765ee9ac86c4340a941e1f26c10b2da19296928d99169fc36dfea1a",
+      "size": 407
+    },
+    {
+      "path": "config/createdieselgenerators-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config createdieselgenerators-server.toml",
+      "sha256": "aa091275a2ce5469c65cc00293ac36bf6ac8ca0529e20f2859424f586aa6472c",
+      "size": 1746
+    },
+    {
+      "path": "config/creategoggles-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config creategoggles-client.toml",
+      "sha256": "a7388317bf092e58a7a4aee6bf6ee22f6a2ae5adaabff30e6ca07b3260eeee42",
+      "size": 224
+    },
+    {
+      "path": "config/creategoggles-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config creategoggles-common.toml",
+      "sha256": "674d0b72918889f050aeac9d59890f35330c833df1c93b35dd4a797020a43c40",
+      "size": 349
+    },
+    {
+      "path": "config/createpropulsion-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config createpropulsion-client.toml",
+      "sha256": "39029971c31577711bdaa9acb85b5f4d1ecd08a7c82240e05c9a164bb70aa231",
+      "size": 2426
+    },
+    {
+      "path": "config/createpropulsion-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config createpropulsion-common.toml",
+      "sha256": "2a88313425c9fee279b5a00b3c94d926a20cee21f119e7356dec120106d8b84b",
+      "size": 49980
+    },
+    {
+      "path": "config/create-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config create-server.toml",
+      "sha256": "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270",
+      "size": 16890
+    },
+    {
+      "path": "config/createtree/skill_tree.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config createtree skill_tree.json",
+      "sha256": "02622733e9f90e6c88ae6cce9105fc154f797d89c6d16f2113fe5d19a0bda1c5",
+      "size": 8915
+    },
+    {
+      "path": "config/createtree-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config createtree-server.toml",
+      "sha256": "652de2eb2a53c45f13586383171033d38fc024dc50a349dd42538d8f1a4690f3",
+      "size": 1897
+    },
+    {
+      "path": "config/createtweakedcontrollers-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config createtweakedcontrollers-client.toml",
+      "sha256": "29a574cda8c1958ee8a4bcc370a6317acf5406ff3e07ed4b821ecc4f5134cc9f",
+      "size": 1176
+    },
+    {
+      "path": "config/dhturbo-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config dhturbo-common.toml",
+      "sha256": "c9482278848752b659773f8cfaadac1bd95bc860500a87fc39bfb377413942c9",
+      "size": 3653
+    },
+    {
+      "path": "config/DistantHorizons.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config DistantHorizons.toml",
+      "sha256": "311727c98a1fa2b8dff3304ede78c1538b31252014b3c9992e93813bd96810cd",
+      "size": 39179
+    },
+    {
+      "path": "config/dynamic_fps.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config dynamic_fps.json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "size": 3
+    },
+    {
+      "path": "config/earthplatform-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config earthplatform-client.toml",
+      "sha256": "1255ac14fffeb353d4308cbc2a941e9cca88c0454922342884a2eda5beb31312",
+      "size": 15012
+    },
+    {
+      "path": "config/earthplatform-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config earthplatform-common.toml",
+      "sha256": "c8a06d81284b927c4ded7059416abd046bf38838b7370ffbbf94ee32ae2102b7",
+      "size": 11342
+    },
+    {
+      "path": "config/emi.css",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config emi.css",
+      "sha256": "3daa466b650e63baa9b758ef46b996636c88a18a150265616c32205ca4f26a2c",
+      "size": 10187
+    },
+    {
+      "path": "config/entityculling.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config entityculling.json",
+      "sha256": "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe",
+      "size": 2248
+    },
+    {
+      "path": "config/ferritecore-mixin.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config ferritecore-mixin.toml",
+      "sha256": "1356f9d52b2dcb2afa5a593e53c286d9c1c3778a6f8b1cf761953b185b7dce78",
+      "size": 1603
+    },
+    {
+      "path": "config/flywheel-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config flywheel-client.toml",
+      "sha256": "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8",
+      "size": 637
+    },
+    {
+      "path": "config/flywheel-client-1.toml.bak",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config flywheel-client-1.toml.bak",
+      "sha256": "49414280350d38397bb99dc9f721e07e8d3d17920094455f08ae10079d460d9a",
+      "size": 637
+    },
+    {
+      "path": "config/flywheel-client-2.toml.bak",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config flywheel-client-2.toml.bak",
+      "sha256": "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8",
+      "size": 637
+    },
+    {
+      "path": "config/fml.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config fml.toml",
+      "sha256": "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825",
+      "size": 1550
+    },
+    {
+      "path": "config/fzzy_config/keybinds.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config fzzy_config keybinds.toml",
+      "sha256": "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f",
+      "size": 6403
+    },
+    {
+      "path": "config/immediatelyfast.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config immediatelyfast.json",
+      "sha256": "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a",
+      "size": 1114
+    },
+    {
+      "path": "config/iris.properties",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config iris.properties",
+      "sha256": "1525ce3787d9bb2911c81ef50705479c549b06c02d78de65e72eaee3e77599e6",
+      "size": 296
+    },
+    {
+      "path": "config/iris-excluded.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config iris-excluded.json",
+      "sha256": "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb",
+      "size": 31
+    },
+    {
+      "path": "config/irisflw-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config irisflw-client.toml",
+      "sha256": "d4337f746eae3c32bbb0965992a7db1c3b25b01f104c4a47213a1f1f544f67da",
+      "size": 729
+    },
+    {
+      "path": "config/jei/blacklist.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config jei blacklist.json",
+      "sha256": "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648",
+      "size": 19
+    },
+    {
+      "path": "config/jei/client/default/jei-client.ini",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config jei client default jei-client.ini",
+      "sha256": "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54",
+      "size": 16999
+    },
+    {
+      "path": "config/jei/client/default/jei-colors.ini",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config jei client default jei-colors.ini",
+      "sha256": "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7",
+      "size": 1655
+    },
+    {
+      "path": "config/jei/client/default/jei-debug.ini",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config jei client default jei-debug.ini",
+      "sha256": "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806",
+      "size": 1174
+    },
+    {
+      "path": "config/jei/client/default/jei-mod-id-format.ini",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config jei client default jei-mod-id-format.ini",
+      "sha256": "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1",
+      "size": 863
+    },
+    {
+      "path": "config/jei/client/recipe-category-sort-order.ini",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config jei client recipe-category-sort-order.ini",
+      "sha256": "b5d6eb8672e74491a46d6fa7fc7e345dfbb31a96c3fa55f00c2e194d563d0f99",
+      "size": 1719
+    },
+    {
+      "path": "config/jei/server/world/default/jei-server.ini",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config jei server world default jei-server.ini",
+      "sha256": "8d8225fc76ea4918d7847badf319ec4d0fca4263e12f6df56f9aa5025403f117",
+      "size": 1205
+    },
+    {
+      "path": "config/lambdynlights.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config lambdynlights.toml",
+      "sha256": "87242c2888762456ad98c5ca1faa14ccd16b5cb78dea2f2154e3e921817120d2",
+      "size": 7119
+    },
+    {
+      "path": "config/lithium.properties",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config lithium.properties",
+      "sha256": "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be",
+      "size": 267
+    },
+    {
+      "path": "config/lithostitched.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config lithostitched.json",
+      "sha256": "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0",
+      "size": 273
+    },
+    {
+      "path": "config/mezz_config/client/default/settings.ini",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config mezz_config client default settings.ini",
+      "sha256": "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249",
+      "size": 1452
+    },
+    {
+      "path": "config/modernfix-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config modernfix-common.toml",
+      "sha256": "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7",
+      "size": 105
+    },
+    {
+      "path": "config/modernfix-mixins.properties",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config modernfix-mixins.properties",
+      "sha256": "a6eef930d175bd2ed9cf2b53df77c6f7ecadf1308db1db577aff6e47c7b59c72",
+      "size": 5816
+    },
+    {
+      "path": "config/moreculling.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config moreculling.toml",
+      "sha256": "db63bd41fae1b92828f13b34b93215549ca167ccf44a4c09d050fe559fa203a5",
+      "size": 540
+    },
+    {
+      "path": "config/MouseTweaks.cfg",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config MouseTweaks.cfg",
+      "sha256": "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4",
+      "size": 135
+    },
+    {
+      "path": "config/neoforge-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config neoforge-client.toml",
+      "sha256": "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0",
+      "size": 578
+    },
+    {
+      "path": "config/neoforge-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config neoforge-common.toml",
+      "sha256": "8575eb5db529376141370dc9cf80bc762c4c70c22f538d3c89254b592e329f73",
+      "size": 1050
+    },
+    {
+      "path": "config/neoforge-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config neoforge-server.toml",
+      "sha256": "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f",
+      "size": 1177
+    },
+    {
+      "path": "config/offroad-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config offroad-server.toml",
+      "sha256": "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b",
+      "size": 1167
+    },
+    {
+      "path": "config/particlerain/config.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config particlerain config.json",
+      "sha256": "d5f5479f36a9cd11d9a834f4539a4b08b1698146e0af49fa5a2be48646c6aac0",
+      "size": 905
+    },
+    {
+      "path": "config/ponder-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config ponder-client.toml",
+      "sha256": "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba",
+      "size": 635
+    },
+    {
+      "path": "config/powergrid-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config powergrid-client.toml",
+      "sha256": "44e32eb7ffca8a97893c63379b4516cb6a9e9f1b1782b0302efb9fa54155a4ae",
+      "size": 1300
+    },
+    {
+      "path": "config/powergrid-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config powergrid-common.toml",
+      "sha256": "83e87856ebe127cef716c77137b3ebc0178612438022fe12498750f94432555c",
+      "size": 624
+    },
+    {
+      "path": "config/powergrid-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config powergrid-server.toml",
+      "sha256": "9d58c62c1164f0e12a54f509139bf2ea40bc75a797a2b3a2ca67f542622f4cad",
+      "size": 14585
+    },
+    {
+      "path": "config/punchy/menu_prefs.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config punchy menu_prefs.json",
+      "sha256": "264a21514b0fbfff206cf3cd96939df4ebd53cc0971994cf38626494b4e87eb6",
+      "size": 128
+    },
+    {
+      "path": "config/punchy/punchy_config.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config punchy punchy_config.json",
+      "sha256": "df06e62447172993cfe2567165cf6fe74036508ac53cb4d83f0fd647852ad815",
+      "size": 1415
+    },
+    {
+      "path": "config/punchy/triggerable-keybindings.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config punchy triggerable-keybindings.json",
+      "sha256": "9148991f4ec6e759cf2b45ea60f02650959b8a3f6ed5b16522ed5ed63cfcf3ea",
+      "size": 101
+    },
+    {
+      "path": "config/punchy_moves/camera.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config punchy_moves camera.json",
+      "sha256": "ba1ee19bb4f82b2462b6087da65b21482ce26b229b968a53ef0ea4b42b6f3746",
+      "size": 360
+    },
+    {
+      "path": "config/punchy_moves/tutorial_seen_v1",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config punchy_moves tutorial_seen_v1",
+      "sha256": "47a8dea66db04a6f2a18b6e27ef53a56f2122c0733e67f3908f1485fe1d4547f",
+      "size": 5
+    },
+    {
+      "path": "config/resourcify.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config resourcify.json",
+      "sha256": "ade1b4a28332a849a0b3dfe006db3d1ef22810301999316fd58a34b130968fb5",
+      "size": 275
+    },
+    {
+      "path": "config/ritchiesprojectilelib-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config ritchiesprojectilelib-server.toml",
+      "sha256": "793c05c7f9975032f536f7b9702a4f892b8beb31e641af1f12ee9c96aed4d013",
+      "size": 710
+    },
+    {
+      "path": "config/rrls.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config rrls.toml",
+      "sha256": "50aa30a1d8c6d5c07552b639a63169d7dc34936d84bd8b97af80e0083e851b9d",
+      "size": 924
+    },
+    {
+      "path": "config/sable-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sable-client.toml",
+      "sha256": "5f816a5d7d32cc56ff3f26e3adbb25c6bfea6d81aba088cca9e00d42d73753e4",
+      "size": 946
+    },
+    {
+      "path": "config/sable-client-1.toml.bak",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sable-client-1.toml.bak",
+      "sha256": "7915780a3c652760bc168a0505dcdceefe4c50c43f604b18c31cdcd7287016a4",
+      "size": 924
+    },
+    {
+      "path": "config/sable-client-2.toml.bak",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sable-client-2.toml.bak",
+      "sha256": "5f816a5d7d32cc56ff3f26e3adbb25c6bfea6d81aba088cca9e00d42d73753e4",
+      "size": 946
+    },
+    {
+      "path": "config/sable-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sable-common.toml",
+      "sha256": "43d5cdfc1997a8aaabfc301e746b773319999d348661a1a7a04b37a70fda93c1",
+      "size": 2243
+    },
+    {
+      "path": "config/sable-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sable-server.toml",
+      "sha256": "9c3e9012ea23ca1449fdfc7df7a8134d4f0f2eacc46f8f8c1ab9ccb2b4510783",
+      "size": 328
+    },
+    {
+      "path": "config/simulated-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config simulated-client.toml",
+      "sha256": "aaeeaedb8179a8e2404a468c0b62fee76dd5becb6c87d870f206733e20009991",
+      "size": 1045
+    },
+    {
+      "path": "config/simulated-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config simulated-server.toml",
+      "sha256": "fbcf40465f120ceac12fdc297e8e196ca2774936406404165402d94009f0e53c",
+      "size": 7249
+    },
+    {
+      "path": "config/skinlayers.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config skinlayers.json",
+      "sha256": "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166",
+      "size": 497
+    },
+    {
+      "path": "config/sliceanddice-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sliceanddice-client.toml",
+      "sha256": "3a5b0f383352483c0afb34cad7800ab7757b70d0028e6edbdb4c67b1762b829d",
+      "size": 29
+    },
+    {
+      "path": "config/sliceanddice-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sliceanddice-common.toml",
+      "sha256": "8c17330d9f9804cd1540b0f442c7f7b7d1dbd3ccb3e22f6c4af222753ffd49ac",
+      "size": 475
+    },
+    {
+      "path": "config/sodiumdynamiclights-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sodiumdynamiclights-client.toml",
+      "sha256": "5b36aeb152da44539b205ccf3e87f0edf46079f7be97aa677bf53c2f370d62d9",
+      "size": 637
+    },
+    {
+      "path": "config/sodium-extra.properties",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sodium-extra.properties",
+      "sha256": "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70",
+      "size": 360
+    },
+    {
+      "path": "config/sodium-extra-options.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sodium-extra-options.json",
+      "sha256": "3e45258c3103e16f128a11f421bdd00745ec74c017aa8f60e0610efd6f5f0dbf",
+      "size": 2175
+    },
+    {
+      "path": "config/sodium-fingerprint.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sodium-fingerprint.json",
+      "sha256": "f5f1320660edbe9a953d8ae9b76e3ac56dc32ed22530c1a553a6d807f626bb27",
+      "size": 427
+    },
+    {
+      "path": "config/sodium-mixins.properties",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sodium-mixins.properties",
+      "sha256": "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01",
+      "size": 258
+    },
+    {
+      "path": "config/sodium-options.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sodium-options.json",
+      "sha256": "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f",
+      "size": 762
+    },
+    {
+      "path": "config/sophisticatedbackpacks-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sophisticatedbackpacks-common.toml",
+      "sha256": "390cb983090cdc5ba9013c0551fcde8ecf579040f970e33de5ecfc500841cb7f",
+      "size": 118
+    },
+    {
+      "path": "config/sophisticatedbackpacks-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sophisticatedbackpacks-server.toml",
+      "sha256": "4db5f73f548139eb189b58dd95d9d78959814ff7738798fa6c0a556da23a9e4a",
+      "size": 24167
+    },
+    {
+      "path": "config/sophisticatedcore-client.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sophisticatedcore-client.toml",
+      "sha256": "12f65a872b73c931b0a192d7e95c7d89f7ef7f1fd33f3ee7ff6bbda12fb8845f",
+      "size": 478
+    },
+    {
+      "path": "config/sophisticatedcore-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config sophisticatedcore-common.toml",
+      "sha256": "ddfd2b40a174d798f0236c3c8931957c70c35549ec3a4485be0bd7d97caa22dd",
+      "size": 130
+    },
+    {
+      "path": "config/ssrd-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config ssrd-common.toml",
+      "sha256": "39bc0883859b0fbe2b735f4db7d2f5d4451ca311746823f78230606916736008",
+      "size": 417
+    },
+    {
+      "path": "config/submarine_hull.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config submarine_hull.json",
+      "sha256": "f887e22c532e044f198bf025376d0eeecb3acaddceb610fbf0a51a9ed9c17260",
+      "size": 344469
+    },
+    {
+      "path": "config/subtle_effects/blocks.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config subtle_effects blocks.toml",
+      "sha256": "0ec5420007790bf721b84e4dc9e548b18fd6ca860e712ae65c877360a1681f10",
+      "size": 4458
+    },
+    {
+      "path": "config/subtle_effects/entities.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config subtle_effects entities.toml",
+      "sha256": "213479a3849d344309a756e2c099eda45dc121062ed4a4aaa10becc73ffa0e6f",
+      "size": 4321
+    },
+    {
+      "path": "config/subtle_effects/environment.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config subtle_effects environment.toml",
+      "sha256": "c9590ef4b1d42e6c7b5dc6feb83450f5aeabc562e9d3af68291b4c8af2e89841",
+      "size": 2503
+    },
+    {
+      "path": "config/subtle_effects/general.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config subtle_effects general.toml",
+      "sha256": "74bd8b71e20adc84cd23cdd59d6b239c8b19ebcabe99f9725ea098bb65f0c87f",
+      "size": 1353
+    },
+    {
+      "path": "config/subtle_effects/items.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config subtle_effects items.toml",
+      "sha256": "20fb36eebeb21c9c94746da542234dda7af5d438dcecd1957b32d925d02b622e",
+      "size": 1119
+    },
+    {
+      "path": "config/tectonic.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config tectonic.json",
+      "sha256": "f8159cd49fec4f6faefa98cff420db36861d71bba7aaa0a55c898b860da75f09",
+      "size": 4366
+    },
+    {
+      "path": "config/tfmg-common.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config tfmg-common.toml",
+      "sha256": "0fb1f8830443bb25e8ee0dde81490b9f49151decd42bb9f5c109ec376f6bb4b0",
+      "size": 3451
+    },
+    {
+      "path": "config/tfmg-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config tfmg-server.toml",
+      "sha256": "f0324f5a9542ea073b7005aa56cb598546f01c7b4e984eab707e5f8082e5fb69",
+      "size": 1889
+    },
+    {
+      "path": "config/tracks-server.toml",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config tracks-server.toml",
+      "sha256": "5670de4aa967e03b3ccdc4feb44e9f68656204051b68cac5ec993d349036afdf",
+      "size": 140
+    },
+    {
+      "path": "config/transition.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config transition.json",
+      "sha256": "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c",
+      "size": 97
+    },
+    {
+      "path": "config/trender.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config trender.json",
+      "sha256": "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124",
+      "size": 47
+    },
+    {
+      "path": "config/xaero/lib/client.cfg",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config xaero lib client.cfg",
+      "sha256": "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336",
+      "size": 26
+    },
+    {
+      "path": "config/xaero/lib/common.cfg",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config xaero lib common.cfg",
+      "sha256": "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2",
+      "size": 236
+    },
+    {
+      "path": "config/xaero/lib/profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config xaero lib profiles default.cfg",
+      "sha256": "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907",
+      "size": 121
+    },
+    {
+      "path": "config/xaero/lib/server_profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config xaero lib server_profiles default.cfg",
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+      "size": 75
+    },
+    {
+      "path": "config/xaero/world-map/client.cfg",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config xaero world-map client.cfg",
+      "sha256": "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d",
+      "size": 521
+    },
+    {
+      "path": "config/xaero/world-map/common.cfg",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config xaero world-map common.cfg",
+      "sha256": "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d",
+      "size": 141
+    },
+    {
+      "path": "config/xaero/world-map/profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config xaero world-map profiles default.cfg",
+      "sha256": "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf",
+      "size": 1619
+    },
+    {
+      "path": "config/xaero/world-map/server_profiles/default.cfg",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config xaero world-map server_profiles default.cfg",
+      "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
+      "size": 75
+    },
+    {
+      "path": "config/xaeropatreon.txt",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config xaeropatreon.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "config/yacl.json5",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config yacl.json5",
+      "sha256": "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e",
+      "size": 250
+    },
+    {
+      "path": "config/zoomify.json",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config zoomify.json",
+      "sha256": "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36",
+      "size": 708
     }
   ]
 }

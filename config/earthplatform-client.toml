@@ -1,0 +1,282 @@
+#How far the far terrain reaches (4 to 48): 4 is about 37 km, 11 about 94 km, 24 about 201 km.
+#25 to 48 (up to about 397 km) is the extreme range, for very powerful computers.
+#Farther costs memory and video memory and takes longer to fill in. Default 11. Changes at once, without a restart.
+#The sharpness setting scales this while playing; this one sets how far the far terrain reaches.
+# Default: 11
+# Range: 4 ~ 48
+detail = 48
+#How sharp far terrain looks: how close coarser levels take over. Changes at once, without a restart.
+#Sharper keeps finer voxels further out but takes longer to fill in and uses more memory; Fast fills in quickest. Default Balanced.
+#Extreme and Ultra are for very powerful computers: several times the far columns, GPU memory and fill-in time of Balanced,
+#and single-digit frame rates even on fast ones, Ultra most of all.
+#Allowed Values: FAST, BALANCED, SHARP, SHARPEST, EXTREME, ULTRA
+sharpness = "BALANCED"
+#A frame rate to hold, in frames per second, or 0 for off (the default). When set, far terrain sharpness
+#steps down, a choice at a time and no lower than Fast, while the game runs slower than this, and back up
+#to the sharpness chosen above when there is room again. It never goes sharper than that choice, and it
+#leaves the far distance alone.
+# Default: 0
+# Range: 0 ~ 240
+targetFrameRate = 0
+#How many far levels are drawn with block textures; further ones use flat colors. Default 8, all of them.
+# Default: 8
+# Range: 0 ~ 8
+texturedFarLevels = 8
+#Show a small note while Earth data downloads, and when it can't be reached.
+showDownloadStatus = true
+#Pick the Earth world type when you open Create World.
+preselectEarth = true
+#Height of the clouds in Earth worlds, in meters above sea level; they also stay at least 1200 m over
+#the ground you stand on. 0 keeps vanilla clouds at Y 192. Shader packs draw their own clouds. Default 2500.
+# Default: 2500
+# Range: 0 ~ 9000
+cloudHeight = 2500
+#Experimental: draw three thick cloud banks at 0.65, 1.5 and 3 times the cloud height, each with its own wind,
+#and weather that clears and clouds over, instead of the single deck. Without a shader pack only. Off by default:
+#clouds can still cut into mountains, and the high bank can show straight streaks. Changes at once.
+layeredClouds = false
+#How finely the layered clouds are sampled: Balanced, High or Cinematic (16, 24 or 32 samples a bank).
+#Higher costs GPU time. Default High.
+#Allowed Values: BALANCED, HIGH, CINEMATIC
+cloudQuality = "HIGH"
+#The most the layered clouds may hide, from 0.2 to 0.98, so some of the view stays when flying inside a bank. Default 0.72.
+# Default: 0.72
+# Range: 0.2 ~ 0.98
+cloudOpacity = 0.72
+
+#Far terrain: engine switches that are also -Dearthplatform... flags (see docs/FLAGS.md)
+[farTerrain]
+	#Same as -Dearthplatform.far.smooth=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farSmooth = false
+	#Same as -Dearthplatform.far.blockTextures=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farBlockTextures = true
+	#Same as -Dearthplatform.far.relief=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farRelief = true
+	#Same as -Dearthplatform.far.faceLight=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farFaceLight = true
+	#Same as -Dearthplatform.far.crowns=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farCrowns = true
+	#Same as -Dearthplatform.far.gradient=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farGradient = true
+	#Same as -Dearthplatform.far.closeTextures=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farCloseTextures = true
+	#Same as -Dearthplatform.far.fade=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farFade = true
+	#Same as -Dearthplatform.far.zoom=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farZoom = true
+	#Same as -Dearthplatform.far.nearGround=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farNearGround = true
+
+#Flying and horizon: engine switches that are also -Dearthplatform... flags (see docs/FLAGS.md)
+[flying]
+	#Same as -Dearthplatform.far.curvature=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farCurvature = false
+	#Same as -Dearthplatform.far.atmosphere=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farAtmosphere = false
+	#Same as -Dearthplatform.far.cruiseSmooth=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farCruiseSmooth = true
+	#Same as -Dearthplatform.map.gpu=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	mapGpu = true
+
+#Clouds and sky: engine switches that are also -Dearthplatform... flags (see docs/FLAGS.md)
+[sky]
+	#Same as -Dearthplatform.far.plainDepth=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farPlainDepth = true
+
+#Nearby blocks: engine switches that are also -Dearthplatform... flags (see docs/FLAGS.md)
+[nearbyBlocks]
+	#Same as -Dearthplatform.cubes.caveCull=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubesCaveCull = true
+	#Same as -Dearthplatform.cubes.caveLine=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubesCaveLine = true
+	#Same as -Dearthplatform.cubes.occlusion=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubesOcclusion = false
+	#Same as -Dearthplatform.cubes.shadowCull=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubesShadowCull = true
+	#Same as -Dearthplatform.cubes.shadowCaves=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubesShadowCaves = true
+	#Same as -Dearthplatform.cubes.skipInterior=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubesSkipInterior = true
+	#Same as -Dearthplatform.cubes.reuseSnapshots=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubesReuseSnapshots = true
+
+#Compatibility: engine switches that are also -Dearthplatform... flags (see docs/FLAGS.md)
+[compatibility]
+	#Same as -Dearthplatform.far.lodDepth=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farLodDepth = true
+	#Same as -Dearthplatform.far.dhPacks=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farDhPacks = true
+	#Same as -Dearthplatform.far.terrainPacks=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farTerrainPacks = true
+	#Same as -Dearthplatform.far.hiddenCull=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farHiddenCull = true
+	#Same as -Dearthplatform.far.twoPhase=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farTwoPhase = false
+	#Same as -Dearthplatform.far.queryCull=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farQueryCull = false
+	#Same as -Dearthplatform.far.skipNear=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farSkipNear = true
+	#Same as -Dearthplatform.far.replayPrepass=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farReplayPrepass = true
+
+#Speed-ups and comparisons: engine switches that are also -Dearthplatform... flags (see docs/FLAGS.md)
+[speedups]
+	#Same as -Dearthplatform.far.firstMeshOrder=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farFirstMeshOrder = true
+	#Same as -Dearthplatform.far.meshQueue=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farMeshQueue = true
+	#Same as -Dearthplatform.far.fastWater=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farFastWater = true
+	#Same as -Dearthplatform.far.trackBytes=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farTrackBytes = true
+	#Same as -Dearthplatform.far.cachePick=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farCachePick = true
+	#Same as -Dearthplatform.far.sharedWater=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farSharedWater = true
+	#Same as -Dearthplatform.far.batchWater=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farBatchWater = true
+	#Same as -Dearthplatform.far.batchStamps=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farBatchStamps = true
+	#Same as -Dearthplatform.far.linkColumns=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farLinkColumns = true
+	#Same as -Dearthplatform.far.reuseDraws=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farReuseDraws = true
+	#Same as -Dearthplatform.far.viewMargin=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farViewMargin = true
+	#Same as -Dearthplatform.far.reuseWalk=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farReuseWalk = true
+	#Same as -Dearthplatform.far.quietMeshes=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farQuietMeshes = true
+	#Same as -Dearthplatform.far.coarseWalks=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farCoarseWalks = true
+	#Same as -Dearthplatform.far.sentInPlace=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farSentInPlace = true
+	#Same as -Dearthplatform.far.partialWalks=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farPartialWalks = true
+	#Same as -Dearthplatform.far.movePatches=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farMovePatches = true
+	#Same as -Dearthplatform.far.maskChanges=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farMaskChanges = true
+	#Same as -Dearthplatform.far.reuseOrder=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farReuseOrder = true
+	#Same as -Dearthplatform.far.ringOrder=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farRingOrder = true
+	#Same as -Dearthplatform.far.fadeThrough=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farFadeThrough = true
+	#Same as -Dearthplatform.far.instantLoad=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farInstantLoad = true
+	#Same as -Dearthplatform.far.indexed=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farIndexed = true
+	#Same as -Dearthplatform.far.indexedAllocator=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farIndexedAllocator = true
+	#Same as -Dearthplatform.far.splitRanges=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farSplitRanges = false
+	#Same as -Dearthplatform.far.cacheCoverage=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farCacheCoverage = true
+	#Same as -Dearthplatform.far.runMesher=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farRunMesher = true
+	#Same as -Dearthplatform.far.recentLooks=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farRecentLooks = true
+	#Same as -Dearthplatform.far.cullTree=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farCullTree = true
+	#Same as -Dearthplatform.cubes.skipBuried=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubesSkipBuried = true
+	#Same as -Dearthplatform.cubes.reusePose=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubesReusePose = true
+	#Same as -Dearthplatform.cubes.occlusionFront=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubesOcclusionFront = true
+	#Same as -Dearthplatform.cubes.regions=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubesRegions = true
+	#Same as -Dearthplatform.cubic.lightmapRing=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubicLightmapRing = true
+
+#Diagnostics: engine switches that are also -Dearthplatform... flags (see docs/FLAGS.md)
+[diagnostics]
+	#Same as -Dearthplatform.far.checkWalk=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farCheckWalk = false
+	#Same as -Dearthplatform.far.checkMask=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farCheckMask = false
+	#Same as -Dearthplatform.cubes.checkMesh=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubesCheckMesh = false
+	#Same as -Dearthplatform.far.gpuTimers=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farGpuTimers = false
+	#Same as -Dearthplatform.far.queryCull.debug=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	farQueryCullDebug = false
+	#Same as -Dearthplatform.gl.checkErrors=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	glCheckErrors = false
+	#Same as -Dearthplatform.cubic.perf=true on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	cubicPerf = false
+	#Same as -Dearthplatform.perfLog=false on the command line, which wins over this setting.
+	#Takes effect when the game starts.
+	perfLog = true
