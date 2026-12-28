@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packName": "Asymptote",
-  "packVersion": "1.0.5",
+  "packVersion": "1.0.6",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.268",
-  "changelog": "Удалён мод C2ME и его конфиг. Всего файлов: 176 (64 мода + 112 конфигов).",
+  "changelog": "Удалён мод Create: The Air Wars и его конфиги. Всего файлов: 171 (63 мода + 108 конфигов).",
   "files": [
     {
       "path": "mods/architectury-13.0.12-neoforge.jar",
@@ -77,12 +77,6 @@
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_submarine-3.3.0.jar",
       "sha256": "99709e004c8a7a36cb3439c0200ffd0c8ff5d7ca4fb77d49f76395d803864ba1",
       "size": 8109785
-    },
-    {
-      "path": "mods/create_the_air_wars-5.00.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/create_the_air_wars-5.00.jar",
-      "sha256": "09f87736350cc23eb578b9868d7767268ef748b1ede8a995c51ee788282e6c1c",
-      "size": 21313903
     },
     {
       "path": "mods/create-1.21.1-6.0.10.jar",
@@ -503,30 +497,6 @@
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_submarine-server.toml",
       "sha256": "629203e657e82f3baa7bf5fe233c168cda7232681e2001e2b2eb143ef401413c",
       "size": 3614
-    },
-    {
-      "path": "config/create_the_air_wars_tab_items.json",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_the_air_wars_tab_items.json",
-      "sha256": "eb08d35d5c5bd11afb26b5886588a3f97bba66d6f3b86ebfb3816b7c92a9f7d6",
-      "size": 2421
-    },
-    {
-      "path": "config/create_the_air_wars-client.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_the_air_wars-client.toml",
-      "sha256": "a92fc284e4c51a5df221d9edc7327daaaf1a5f3a65d72a715bce4ac5d40a2f38",
-      "size": 564
-    },
-    {
-      "path": "config/create_the_air_wars-radar.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_the_air_wars-radar.toml",
-      "sha256": "638620e1456a8af4dca1fa32d6c2212e4752ab695bac53785f46dbe277a137c4",
-      "size": 327
-    },
-    {
-      "path": "config/create_the_air_wars-server.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create_the_air_wars-server.toml",
-      "sha256": "c96379be1700f000d34eb26ff767cd5a0ea0b419392af26ef5ce014221e8e4af",
-      "size": 662
     },
     {
       "path": "config/createbigcannons-client.toml",
