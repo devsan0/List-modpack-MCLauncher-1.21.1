@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packName": "Asymptote",
-  "packVersion": "1.0.6",
+  "packVersion": "1.0.7",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.268",
-  "changelog": "Удалён мод Create: The Air Wars и его конфиги. Всего файлов: 171 (63 мода + 108 конфигов).",
+  "changelog": "Удалён мод Create: Constellation и его конфиги. Всего файлов: 168 (62 мода + 106 конфигов).",
   "files": [
     {
       "path": "mods/architectury-13.0.12-neoforge.jar",
@@ -125,12 +125,6 @@
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createpropulsion-2.1.jar",
       "sha256": "87a303f6d47b6f9e3bec2f6acb3cc23fd7ee78963cf439255c5aad6665a08e1a",
       "size": 2185379
-    },
-    {
-      "path": "mods/createtree-3.2.5.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createtree-3.2.5.jar",
-      "sha256": "e0a931ae53ac01a107074b7c689af8bf0d672ba34986b64c1998587eaa3b60e9",
-      "size": 218611
     },
     {
       "path": "mods/dhturbo-neoforge-1.21.1-1.6.7.jar",
@@ -569,18 +563,6 @@
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/create-server.toml",
       "sha256": "f1a3edd31cdcf2b602b7d51d1fe8ba5e88d6403580ba382ba4cbfab1ecb3a365",
       "size": 16286
-    },
-    {
-      "path": "config/createtree/skill_tree.json",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/createtree/skill_tree.json",
-      "sha256": "02622733e9f90e6c88ae6cce9105fc154f797d89c6d16f2113fe5d19a0bda1c5",
-      "size": 8915
-    },
-    {
-      "path": "config/createtree-server.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/createtree-server.toml",
-      "sha256": "424a4d295bca2532406b72841c3fad1f6d0f5bd386b1c2e1305f651ee367a4e6",
-      "size": 1836
     },
     {
       "path": "config/dhturbo-common.toml",
