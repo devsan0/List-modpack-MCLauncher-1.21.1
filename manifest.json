@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packName": "Asymptote",
-  "packVersion": "1.0.4",
+  "packVersion": "1.0.5",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.268",
-  "changelog": "Исправлены размеры и SHA-256 конфигов после перевода репозитория на побайтовый checkout. Всего файлов: 178 (65 модов + 113 конфигов).",
+  "changelog": "Удалён мод C2ME и его конфиг. Всего файлов: 176 (64 мода + 112 конфигов).",
   "files": [
     {
       "path": "mods/architectury-13.0.12-neoforge.jar",
@@ -23,12 +23,6 @@
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/bellsandwhistles-0.4.7-1.21.1.jar",
       "sha256": "a438cf2ea3a05120e12342484f1e12ca11526fbf4195d259ce1d7df8a9b3ffca",
       "size": 193619
-    },
-    {
-      "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
-      "sha256": "a04533b015e8e4d411d571c081c3ff7b28fb42ab6dea0046a3cde3e54166befd",
-      "size": 3717706
     },
     {
       "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
@@ -413,12 +407,6 @@
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/badoptimizations.txt",
       "sha256": "9a78f6fee180ae4d08ea99f9eaba3ec00ee06887f1d171152b44f4de3596ee34",
       "size": 3540
-    },
-    {
-      "path": "config/c2me.toml",
-      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/config/c2me.toml",
-      "sha256": "91919b01d2db9eb86c6db2b50897b99662dc84fe7da5cae7aa1a81443436158f",
-      "size": 12204
     },
     {
       "path": "config/chat_heads.json5",
