@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packName": "Asymptote",
-  "packVersion": "1.0.7",
+  "packVersion": "1.0.8",
   "minecraftVersion": "1.21.1",
   "neoForgeVersion": "21.1.268",
-  "changelog": "Удалён мод Create: Constellation и его конфиги. Всего файлов: 168 (62 мода + 106 конфигов).",
+  "changelog": "Добавлены новые моды (7): Brewin' And Chewin', Create: Contraption Terminals, Farmer's Delight, Let's Do: Foundation, Let's Do: Vinery, Farmer's Smoke, Tom's Simple Storage. Всего файлов: 175 (69 мода + 106 конфигов).",
   "files": [
     {
       "path": "mods/architectury-13.0.12-neoforge.jar",
@@ -377,6 +377,48 @@
       "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/zoomify-neoforge-1.5.0.jar",
       "sha256": "d21955b3ca75e61ac3de8c9b25faa27b729ceeb1d71b950d965c38d4e6abd2f6",
       "size": 462903
+    },
+    {
+      "path": "mods/BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar",
+      "sha256": "9f6581823c2449dde4ac1e9b4f5a7cc226c42e058e656741ab392f714f443971",
+      "size": 1575450
+    },
+    {
+      "path": "mods/createcontraptionterminals-1.21-1.4.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/createcontraptionterminals-1.21-1.4.0.jar",
+      "sha256": "ce67a1d5543a1629460bcfd530f595e024fc89ebb7861bf1094aa398df19d9ee",
+      "size": 91226
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-1.3.5.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/FarmersDelight-1.21.1-1.3.5.jar",
+      "sha256": "1c99550352c57a5a2f4ed90252d176fe99b2ccc44b85e3969a9f732e97912f05",
+      "size": 3185634
+    },
+    {
+      "path": "mods/letsdo-foundation-neoforge-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/letsdo-foundation-neoforge-1.1.0.jar",
+      "sha256": "d791a82c8dc26e7c9194de82b5fa6d918adbd5cd219e6d962e354df1f0e6ace1",
+      "size": 784047
+    },
+    {
+      "path": "mods/letsdo-vinery-neoforge-1.5.7.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/letsdo-vinery-neoforge-1.5.7.jar",
+      "sha256": "00b84c5a8b4521dbb0410544c8e5739da228fe1786ccfd5b3d267bbe0a8dfc2e",
+      "size": 2103881
+    },
+    {
+      "path": "mods/SmokersDelight-1.21.1-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/SmokersDelight-1.21.1-1.0.0.jar",
+      "sha256": "8fa4a18443725ec7a5a2b157139fa78451268df239516d2d9d42a72d5a6db635",
+      "size": 1050657
+    },
+    {
+      "path": "mods/toms_storage-1.21-2.4.2.jar",
+      "url": "https://raw.githubusercontent.com/devsan0/List-modpack-MCLauncher-1.21.1/main/mods/toms_storage-1.21-2.4.2.jar",
+      "sha256": "a703e28391b914298223a515238c8729007606f2f967a83b65b8d5cb39e0789d",
+      "size": 856803
     },
     {
       "path": "config/aeronautics-client.toml",
